@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "source": "https://www.madeinamerica.gov/media/waivers/ffa-waivers.csv",
   "counts": {
     "under_consideration": 131,
@@ -11,7 +11,7 @@
       "id": "6aee6ef83322bc06298c60bc",
       "title": "General Applicability Nonavailability Waiver of the Buy America Domestic Content Procurement Preference as Applied to Recipients of Broadband Equity, Access, and Deployment Program",
       "agency": "Department of Commerce",
-      "buyer": "AK DEPARTMENT OF COMMERCE COMMUNITY ECONO",
+      "buyer": "",
       "items": [
         {
           "product": "Unrepeatered submarine fiber optic cable",
@@ -61,7 +61,7 @@
       "id": "6aed6a05c5f1e18ad94d1332",
       "title": "PROPOSED GENERAL APPLICABILITY PUBLIC INTEREST WAIVER IN SUPPORT OF OPERATIONAL EFFICIENCY: DE MINIMIS PURCHASES AND MINOR COMPONENTS UNDER BUILD AMERICA, BUY AMERICA PROVISIONS AS APPLIED TO RECIPIENTS OF ARC FEDERAL FINANCIAL ASSISTANCE",
       "agency": "Appalachian Regional Commission",
-      "buyer": "KING COUNTY METRO TRANSIT",
+      "buyer": "",
       "items": [],
       "amount_usd": null,
       "comment_deadline": "2027-01-07",
@@ -402,7 +402,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Waiver-W-0000386.pdf",
-      "class": "Heating & cooling",
+      "class": "Meters & instruments",
       "location": "The proposed project consists of the following major infrastructure activities: New construction of 66-unit affordable housing The proposed project location is: 1601 69th Street Sacramento, CA 95819"
     },
     {
@@ -522,7 +522,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Waiver-W-0000459.pdf",
-      "class": "Steel & metal",
+      "class": "Building materials",
       "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 365 E. Spring Street, Columbus, Ohio 43215"
     },
     {
@@ -1009,7 +1009,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Terrano-Apartments-W-0000234.pdf",
-      "class": "Building controls",
+      "class": "Meters & instruments",
       "location": "The proposed project consists of the following major infrastructure activities: Acquisition, demolition and construction of affordable housing The proposed project location is: The project is located at: the project will be located at 111 99th Ave NE, Blaine, MN 55434."
     },
     {
@@ -1114,7 +1114,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Switchgrass-W-0000358-Draft-waiver.pdf",
-      "class": "Steel & metal",
+      "class": "Plumbing & water",
       "location": "The proposed project consists of the following major infrastructure activities: New built for affordable housing The proposed project location is: 3800 South Mason Street in Fort Collins, Colorado"
     },
     {
@@ -1531,7 +1531,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.epa.gov/system/files/documents/2026-10/solicitation-of-public-comment-for-port-of-philadelphia-ship-to-shore-nonavailability-waiver.pdf",
-      "class": "Elevators",
+      "class": "Vehicles & machinery",
       "location": "PhilaPort is investing in infrastructure modernization to enhance operational capacity and competitiveness, including a current initiative for the procurement of ship-to-shore cranes using EPA Clean Ports Program grant funds. PhilaPort\u2019s Strategic Transition to Electrify the Port of Philadelphia (STEPP)-#5Y-953A0066 Project includes the purchase and installation of two ship-to-shore electric gantry cranes at the Tioga Marine Terminal in Philadelphia."
     },
     {
@@ -1724,7 +1724,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.epa.gov/system/files/documents/2026-09/vicksburg-ms-water-meters.pdf",
-      "class": "Building controls",
+      "class": "Meters & instruments",
       "location": "The project, taking place in Vicksburg, Mississippi, includes the furnishing of specified AMI smart water meters, software, hardware, and radios/transmitters. The existing water meters were installed over 20 years ago and need replacement. These water meters are contributing to inaccurate readings, inefficiencies in the Applicant\u2019s management of its system, and unaccounted for water loss. By undertaking this project, the Applicant aims to improve the community\u2019s water infrastructure, increasing operational efficiency, reliability, and capacity of the system for existing and future service needs."
     },
     {
@@ -1868,7 +1868,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Draft-Proposed-Nonavailability-Waiver-W-0000203-Fort-Collins-Windtrail-Park.pdf",
-      "class": "Steel & metal",
+      "class": "Plumbing & water",
       "location": "The proposed project consists of the following major infrastructure activities: Rehabilitation of affordable housing The proposed project location is: 2120 Bridgefield Lane and 945 Rolland Moore Drive in Fort Collins, Colorado."
     },
     {
@@ -1997,7 +1997,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-36",
-      "class": "Electrical gear",
+      "class": "Meters & instruments",
       "location": "The proposed project consists of the following major infrastructure activities: Public Utility District No. 1 of Snohomish County\u2019s Secure Modern Automated and Reliable The total infrastructure project include the installation of Advanced Metering Infrastructure (AMI), 224 miles of fiber, and substation security cameras throughout REC's 22-county service territory in Virginia. The proposed project location is: Virginia counties: Albemarle, Caroline, Clarke, Culpeper, Essex, Fauquier, Frederick, Goochland, Greene, Hanover, King & Queen, King William, Louisa, Madison, Orange, Page, Rappahannock, Rockingham, Shenandoah, Spotsylvania, Stafford, and Warren."
     },
     {
@@ -2103,7 +2103,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-33",
-      "class": "Telecom & IT",
+      "class": "Meters & instruments",
       "location": "The City of Northwood is planning to replace approximately 835 electrical meters as part of a critical upgrade to Advanced Metering Infrastructure (AMI). This project includes the installation of new AMI hardware and software, along with comprehensive training for city staff to ensure effective and sustainable operation of the modernized system. The proposed project location is Northwood, North Dakota."
     },
     {
@@ -2173,7 +2173,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-34",
-      "class": "Telecom & IT",
+      "class": "Meters & instruments",
       "location": "PacifiCorp requests this waiver to support the deployment of Advanced Metering Infrastructure (AMI) meters across PacifiCorp\u2019s northern California service territory. Approximately 450 advanced meters will be deployed to improve communication backhaul coverage, paired with the installation of approximately 40 devices with remote connectivity to enhance situational awareness capabilities across the service area. These devices provide enhanced situational awareness for improved outage detection and restoration prior to customer calls using high impedance fault location by more accurately pinpointing energized, downed conductors. This project is a key component of PacifiCorp\u2019s grid modernization strategy. AMI meters enable advanced functions such as real-time outage detection and voltage monitoring. These capabilities are essential to meeting California\u2019s regulatory requirements for system resiliency and to achieving broader federal and state infrastructure modernization objectives. The proposed project location: Northern California"
     },
     {
@@ -2224,7 +2224,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Fort-Worth-W-0000157.pdf",
-      "class": "Heating & cooling",
+      "class": "Meters & instruments",
       "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 2757 Moresby Street, Fort Worth, Texas, 76105"
     },
     {
@@ -2344,7 +2344,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Nonavailability-Waiver-W-0000382-Fort-Worth.pdf",
-      "class": "Steel & metal",
+      "class": "Building materials",
       "location": "The proposed project consists of the following major infrastructure activities: Partnership will use HOME Funds for a portion of the costs to develop Columbia Renaissance Square III, an affordable housing development for families to be located at 2757 Moresby Street, Fort Worth, Texas, 76105."
     },
     {
@@ -2610,7 +2610,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-27",
-      "class": "Building controls",
+      "class": "Meters & instruments",
       "location": "The main goal across these projects is to install AMI equipment at Illinois cooperative and municipal electric utilities that will significantly enhance grid resilience and situational awareness of disruptive events (especially extreme cold and storms), with additional outcomes of reducing outage frequency and duration, supporting grid visibility, enabling grid modernization, and creating operational efficiencies and cost savings. The upgrade will help reduce outages due to faster and more accurate issue identification and crew response time. Specifically, this will lead to a reduction in SAIDI, CAIDI, and SAIFI metrics. AMI will also enable real-time monitoring of member services at the Illinois electric coop and municipal utilities, expand their remote disconnect capabilities, data analytics, demand response, and personal energy management. This technology will enable the identification of temporary disruptions of power, thereby strengthening the distribution system and improving resiliency to widespread outages, such as those caused by extreme cold and severe storms. The proposed project location is Adams, Alexander, Brown, Fulton, Hancock, Jackson, Jefferson, Johnson, Marion, Massac, McDonough, Pike, Pope, Pulaski, Schuyler, Union, Washington, and Williamson Counties in Illinois."
     },
     {
@@ -2692,7 +2692,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-25",
-      "class": "Building controls",
+      "class": "Meters & instruments",
       "location": "The proposed infrastructure project represents a comprehensive effort to strengthen the reliability, safety, and resilience of the electric grid serving the City of Lafayette and its residents. Implementing Advanced Metering Infrastructure (AMI) and smart meters will provide the city with integrated GPS mapping and alert capabilities, enabling faster outage response, improved communication, and enhanced customer service. The system\u2019s real-time data will also support energy efficiency and conservation efforts, contributing to a more sustainable and resilient power grid for the city. The proposed project location is the City of Lafayette, Georgia"
     },
     {
@@ -2902,7 +2902,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-23",
-      "class": "Telecom & IT",
+      "class": "Meters & instruments",
       "location": "The proposed project includes the upgrade of meter infrastructure and old-line equipment to new, smart equipment for better monitoring. The new system would allow the sub-recipient to view the system remotely in real time and mitigate any unforeseen issues that may happen. It would also provide data that the sub-recipient is currently lacking, such as System Average Interruption Duration Index (SAIDI), System Average Interruption Frequency Index (SAIFI), Customer Average Interruption Duration Index (CAIDI), and Customer Average Interruption Frequency Index (CAIFI). Sub-recipient will install a cellular router in a central location and repeaters in three other locations in order to mesh cover the entire service territory. This equipment will be mounted on utility poles currently in use within the system. This phase of the project is replacing 242 old electric meters with Tantalus smart meters. This system will work with the current CMRs (compact modular reclosers). These upgrades will impact all current and future customers. The proposed project location is Troy, Montana."
     },
     {
@@ -3151,7 +3151,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.epa.gov/system/files/documents/2026-06/baba-spc-glwa-combined.pdf",
-      "class": "Building controls",
+      "class": "Meters & instruments",
       "location": "The project, which is located in Detroit, Michigan, is focused on improving facility treatment reliability, flexibility, operation, maintenance, and safety features to support planned increases in demand at the Applicant\u2019s Oakwood CSO Retention Treatment Basin and Pump Station and the Leib CSO Screening and Disinfection Facility. Improvements to the facilities are planned for the chemical feed systems, flushing systems, screening systems, disinfection processes, instrumentation, controls, and electrical systems. Additional site-specific improvements will be undertaken at both facilities."
     },
     {
@@ -3500,7 +3500,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-02",
-      "class": "Telecom & IT",
+      "class": "Meters & instruments",
       "location": "The community of the Town of Middletown (Middletown), in Indiana's Henry County, will be joining IMPA Service Corps. (ISC) Advance Metering Infrastructure (AMI) program. The program allows IMPA members to benefit from the economies of scale as the cost of the software and analytics is spread across multiple communities (thus multiple meters). The metering technology ISC uses is called Tantalus, any of IMPA's 61 member communities who choose to participate in the program must use Tantalus compatible meters and specific Tantalus communication components."
     },
     {
@@ -3519,7 +3519,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-03",
-      "class": "Building controls",
+      "class": "Meters & instruments",
       "location": "a. This project is for the purchase and installation of an Advanced Metering Infrastructure (AMI) system for 3,300 services in the City of Estherville, Iowa service territory. Infrastructure includes the AMI meters to be placed at each service location along with the software to run the system, transformers for power, suitable pole, wiring/grounding for power, and communication backhaul. The AMI system will digest, collect, and receive usage information to allow for billing integration and outage management features, as well as load management and distribution monitoring. It will also allow the city to receive real time data on infrastructure and enable the city to monitor and control outages as well as restoring service to customers as quickly as possible. b. The proposed project location is: City of Estherville, Iowa."
     },
     {
@@ -3538,7 +3538,7 @@
       "comment_open": false,
       "status": "Under Consideration",
       "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-04",
-      "class": "Building controls",
+      "class": "Meters & instruments",
       "location": "a. The proposed project consists of the following major infrastructure activities: The planned electrical system upgrades - Advanced Metering Infrastructure System and Electrical Meter Purchase - Danville, Iowa - 2025. The electrical improvements include 410 residential smart meters, 20 residential/commercial three-phase smart meters, software, handheld ERT reader and other miscellaneous work associated with this type of project. b. The proposed project location is: Danville, Des Moines County, Iowa."
     },
     {
