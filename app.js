@@ -12,6 +12,45 @@
 
   var ALERT_BODY = "Please send me Waiver Watch alerts.\n\nCompany:\nWhat you make:\nYour email:\n";
 
+  // mailto: does nothing for people who use webmail, so every email button opens this box instead:
+  // the address and message to copy, plus Gmail / Outlook / email-app links prefilled.
+  var current = { subject: "", lead: "" };
+  function setNote(t) { var n = document.getElementById("copy-note"); if (n) n.textContent = t; }
+  function copy(text, what) {
+    var done = function () { setNote(what + " copied."); };
+    var fallback = function () {
+      var m = document.getElementById("contact-msg");
+      var tmp = document.createElement("textarea"); tmp.value = text; document.body.appendChild(tmp); tmp.select();
+      try { document.execCommand("copy"); done(); } catch (e) { setNote("Select the text and copy it by hand."); }
+      document.body.removeChild(tmp); if (m) m.blur();
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+  }
+  function refreshLinks() {
+    var body = document.getElementById("contact-msg").value, sub = current.subject;
+    document.getElementById("open-gmail").href = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(EMAIL) +
+      "&su=" + encodeURIComponent(sub) + "&body=" + encodeURIComponent(body);
+    document.getElementById("open-outlook").href = "https://outlook.office.com/mail/deeplink/compose?to=" + encodeURIComponent(EMAIL) +
+      "&subject=" + encodeURIComponent(sub) + "&body=" + encodeURIComponent(body);
+    document.getElementById("open-app").href = mailto(sub, body);
+  }
+  function openContact(subject, body, lead, title) {
+    var d = document.getElementById("contact");
+    if (!d || typeof d.showModal !== "function") return false;
+    current.subject = subject;
+    document.getElementById("contact-h").textContent = title || "Email Waiver Watch";
+    document.getElementById("contact-lead").textContent = lead || "Send this to:";
+    document.getElementById("contact-msg").value = body;
+    setNote("");
+    refreshLinks();
+    d.showModal();
+    return true;
+  }
+  function contactButton(a, subject, body, lead, title) {
+    a.href = mailto(subject, body);
+    a.addEventListener("click", function (e) { if (openContact(subject, body, lead, title)) e.preventDefault(); });
+  }
+
   // Small DOM builder. Text is always set with textContent.
   function el(tag, attrs, kids) {
     var n = document.createElement(tag);
@@ -107,7 +146,9 @@
     var subj = "I make: " + p.name + " (waiver " + (w.id || "unknown") + ")";
     var body = "I make this product.\n\nCompany:\nWhat you make:\nYour email:\n\n---\nWaiver: " + (w.title || "") +
       "\nBuyer: " + (w.buyer || "") + "\nAgency: " + (w.agency || "") + "\nWaiver id: " + (w.id || "") + "\n";
-    actions.appendChild(el("a", { className: "btn btn-line", href: mailto(subj, body), text: "I make this" }));
+    var mine = el("a", { className: "btn btn-line", href: "#", text: "I make this" });
+    contactButton(mine, subj, body, "We'll help you reach the buyer before the deadline. Send it to:", "Tell us you make it");
+    actions.appendChild(mine);
 
     return el("article", { className: "card" }, [h, dl, facts, actions]);
   }
@@ -166,10 +207,17 @@
   function init() {
     ["alerts-btn", "alerts-btn-2"].forEach(function (id) {
       var b = document.getElementById(id);
-      if (b) b.href = mailto("Send me Waiver Watch alerts", ALERT_BODY);
+      if (b) contactButton(b, "Send me Waiver Watch alerts", ALERT_BODY, "Fill in the three lines and send it to:", "Get free alerts");
     });
     var c = document.getElementById("contact-link");
-    c.href = "mailto:" + EMAIL; c.textContent = EMAIL;
+    c.textContent = EMAIL;
+    contactButton(c, "Question about Waiver Watch", "", "Send your question to:", "Ask a question");
+    document.getElementById("copy-addr").addEventListener("click", function () { copy(EMAIL, "Address"); });
+    document.getElementById("copy-msg").addEventListener("click", function () {
+      var m = document.getElementById("contact-msg").value;
+      copy((current.subject ? "Subject: " + current.subject + "\n\n" : "") + m, "Message");
+    });
+    document.getElementById("contact-msg").addEventListener("input", refreshLinks);
 
     fetch("data/waivers.json", { cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })

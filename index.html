@@ -55,5 +55,23 @@
   <p>Data: <a id="source-link" href="https://www.madeinamerica.gov/media/waivers/ffa-waivers.csv" rel="noopener">madeinamerica.gov</a> public waiver file, updated <span id="gen-date">recently</span>. Not affiliated with the US government.</p>
   <p>Run by Yuepheng Yang. Contact: <a id="contact-link" href="#">waiverwatch.alerts@gmail.com</a></p>
 </footer>
+<dialog id="contact" aria-labelledby="contact-h">
+  <form method="dialog" class="dlg">
+    <h2 id="contact-h">Email Waiver Watch</h2>
+    <p class="dlg-lead" id="contact-lead">Send this to:</p>
+    <div class="dlg-row"><strong id="contact-addr">waiverwatch.alerts@gmail.com</strong> <button type="button" class="btn btn-line btn-sm" id="copy-addr">Copy address</button></div>
+    <label class="dlg-label" for="contact-msg">Your message (already written, edit if you like)</label>
+    <textarea id="contact-msg" rows="7"></textarea>
+    <button type="button" class="btn btn-line btn-sm" id="copy-msg">Copy message</button>
+    <p class="dlg-lead">Or open it ready to send in:</p>
+    <div class="dlg-open">
+      <a class="btn btn-primary" id="open-gmail" target="_blank" rel="noopener noreferrer" href="#">Gmail</a>
+      <a class="btn btn-ink" id="open-outlook" target="_blank" rel="noopener noreferrer" href="#">Outlook</a>
+      <a class="btn btn-line" id="open-app" href="#">My email app</a>
+    </div>
+    <p class="dlg-note" id="copy-note" aria-live="polite"></p>
+    <button class="btn btn-quiet" value="close">Close</button>
+  </form>
+</dialog>
 </body>
 </html>
