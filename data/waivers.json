@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "source": "https://www.madeinamerica.gov/media/waivers/ffa-waivers.csv",
   "counts": {
-    "under_consideration": 131,
-    "comment_open": 3,
+    "under_consideration": 110,
+    "comment_open": 4,
     "open_in_scope": 2
   },
   "waivers": [
@@ -58,6 +58,25 @@
       "location": "Under CEO's PRG grant, a subaward with Intermountain Health will replace an obsolete and unsupported HVAC control system at the Saint Joseph Hospital Medical Specialty Clinic (MSC) in Denver, Colorado that houses critical healthcare tenants, including the Birthing Center of Denver and Children\u2019s Hospital specialty suites."
     },
     {
+      "id": "6aeec5c2b5766507dd1f773c",
+      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Veterans Park Plaza for Granite Sphere Fountain (HUD Waiver #W-0000481)",
+      "agency": "Department of Housing and Urban Development",
+      "buyer": "COUNTY OF KANE",
+      "items": [
+        {
+          "product": "Granite Sphere Fountain",
+          "naics": "327991"
+        }
+      ],
+      "amount_usd": 504000.0,
+      "comment_deadline": "2027-01-06",
+      "comment_open": true,
+      "status": "Under Consideration",
+      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Draft-Proposed-Nonavailability-Waiver-Kane-County-W-0000481.pdf",
+      "class": "Other",
+      "location": "The proposed project consists of the following major infrastructure activities: Construction of graphite sphere fountain. The proposed project location is: The location is to the east of Willow Way near the intersection with Fairview Drive in North Aurora."
+    },
+    {
       "id": "6aed6a05c5f1e18ad94d1332",
       "title": "PROPOSED GENERAL APPLICABILITY PUBLIC INTEREST WAIVER IN SUPPORT OF OPERATIONAL EFFICIENCY: DE MINIMIS PURCHASES AND MINOR COMPONENTS UNDER BUILD AMERICA, BUY AMERICA PROVISIONS AS APPLIED TO RECIPIENTS OF ARC FEDERAL FINANCIAL ASSISTANCE",
       "agency": "Appalachian Regional Commission",
@@ -108,25 +127,6 @@
       "comment_link": "https://www.usda.gov/sites/default/files/documents/livingston-hospital-lexington-ky-hvac-vrf-ductless-split-usda-proposed-waiver.pdf",
       "class": "Heating & cooling",
       "location": "he proposed project consists of the following major infrastructure activities: Building Construction (Addition and renovation) - 56,500 sq. ft. new addition (Nursing Unit, Emergency, Imaging, Surgery) and 5,400 sq. ft. renovation (Oncology & Pharmacy)"
-    },
-    {
-      "id": "6af3ca83af54462e28b6fd4f",
-      "title": "Project-Specific Nonavailability Waiver of Build America, Buy America Requirements to the Wildenhaus Place Project for Inverter-Driven Heat Pump Compressors (HUD Waiver #W-0000528)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "COUNTY OF MONTGOMERY",
-      "items": [
-        {
-          "product": "Inverter-driven heat pump",
-          "naics": "333415"
-        }
-      ],
-      "amount_usd": 1000000.0,
-      "comment_deadline": "2026-12-15",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Wildenhaus-Limited-W-0000528.pdf",
-      "class": "Heating & cooling",
-      "location": "Construction of affordable housing, proposed project location is 4100 West Third Street, Dayton, Ohio."
     },
     {
       "id": "6ad02b285ca21eec46da2f7d",
@@ -362,87 +362,6 @@
       "comment_link": "https://www.federalregister.gov/documents/2026/10/23/2026-21634/general-applicability-public-interest-waiver-to-indian-tribes-proposed-extension-of-manufactured",
       "class": "unclassified",
       "location": ""
-    },
-    {
-      "id": "6adab9c6eadedc7fb5941de1",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Marguerites Place for heat pumps (HUD Waiver #W-0000409)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "CITY OF NASHUA",
-      "items": [
-        {
-          "product": "Air Source Heat Pump",
-          "naics": "236116"
-        }
-      ],
-      "amount_usd": 2500000.0,
-      "comment_deadline": "2026-11-19",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Marguerites-Place-W-0000409.pdf",
-      "class": "Other",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 106 Pine Street, Nashua, New Hampshire"
-    },
-    {
-      "id": "6adcb5795e7a3f62453d7bb6",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Scotty's Station Apartment for HVAC Outdoor Condensing Units and Group Metering Assembly (HUD Waiver #W-0000386)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "SACRAMENTO HOUSING AND REDEVELOPMENT AGENCY",
-      "items": [
-        {
-          "product": "HVAC Condensing Units",
-          "naics": "333415"
-        },
-        {
-          "product": "Group Metering Assembly",
-          "naics": "335313"
-        }
-      ],
-      "amount_usd": 1097582.41,
-      "comment_deadline": "2026-11-19",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Waiver-W-0000386.pdf",
-      "class": "Meters & instruments",
-      "location": "The proposed project consists of the following major infrastructure activities: New construction of 66-unit affordable housing The proposed project location is: 1601 69th Street Sacramento, CA 95819"
-    },
-    {
-      "id": "6ae12abdba377a4eec19d017",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements for the Cedar View Apartments Affordable Housing Development for Flashing, Freight Elevators, Fire-Resistant Glass, Ductless Split Systems, Wall Hung Sinks, and a Door Access Control System (HUD Waiver #W-0000350)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "MINNESOTA HOUSING FINANCE AGENCY",
-      "items": [
-        {
-          "product": "Self-Adhered Flashing",
-          "naics": "238170"
-        },
-        {
-          "product": "Traction Elevator",
-          "naics": "333921"
-        },
-        {
-          "product": "Fire-resistant glass",
-          "naics": "238150"
-        },
-        {
-          "product": "Ductless split system",
-          "naics": "333415"
-        },
-        {
-          "product": "Wall hung sink",
-          "naics": "327110"
-        },
-        {
-          "product": "Door access control system",
-          "naics": "561621"
-        }
-      ],
-      "amount_usd": 4000000.0,
-      "comment_deadline": "2026-11-19",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Minn-Housing-Finance-Agency-W-0000350.pdf",
-      "class": "Building materials",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 15th Ave NE, Austin, MN 55912"
     },
     {
       "id": "6ad68b5fdb4e187367522c1a",
@@ -755,63 +674,6 @@
       "location": "Infrastructure Project Description and Location: The project is located in Lebanon, NH. The proposed 17,592 square feet (sf) newly constructed recovery facility will provide 12 beds for women with substance use disorder and their children. Description of Project: Families Flourish Northeast, Inc. (FFNE) will receive FY26 Congressionally Directed Spending $1,000,000 funds, to provide a 17,592 sf recovery facility with 12 beds for women with substance use disorder and their children in Lebanon, NH. Families Flourish Northeast, Inc.is set to develop a state-of-the-art residential treatment facility to provide essential living space and recovery services for up to 12 women with severe substance use disorder (SUD)/opioid use disorder (OUD) and their children, ages 0-12. The project is located within walking distance of Dartmouth Hitchcock Medical Center which will allow for consistent connections for residents with medical staff and clinical support as well as access to their Neonatal Intensive Care Unit. The trauma informed design includes administrative/program space as well as living/dining/kitchen areas on the first floor; bedrooms, bathrooms, group meeting spaces and staff rooms on the second and third floors; and access to the natural environment within enclosed porches and fenced backyard areas. These elements are critical to achieving FFNE\u2019s vision of supporting lifelong health, healing, and recovery for women, children, families, and communities by interrupting the intergenerational cycle of addiction."
     },
     {
-      "id": "6ad8749691524f209a862747",
-      "title": "Project-Level Nonavailability Waiver of Build America Buy America Act Requirements to the Zaria for Manufactured Products (elevators) (HUD Waiver #W-0000328)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "MINNESOTA HOUSING FINANCE AGENCY",
-      "items": [
-        {
-          "product": "MRL traction elevator",
-          "naics": "333921"
-        }
-      ],
-      "amount_usd": 3440500.0,
-      "comment_deadline": "2026-11-16",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Zaria-W-0000328.pdf",
-      "class": "Elevators",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 3033 Blaisdell Avenue, Minneapolis, MN"
-    },
-    {
-      "id": "6ada404ff0c479ca63d6acd7",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the rehabilitation of a rural 7 -unit senior affordable housing for Jewel City 2 for Mini Split Heat Pumps (HUD Waiver #W-0000307)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "NORTH DAKOTA HOUSING FINANCING AGENCY",
-      "items": [
-        {
-          "product": "Mini Split Heat Pumps",
-          "naics": "333415"
-        }
-      ],
-      "amount_usd": 1385850.0,
-      "comment_deadline": "2026-11-16",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Jewel-City-2-W-0000307.pdf",
-      "class": "Heating & cooling",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing. The proposed project location is: 304 2nd Ave SE, Rolla, ND 58367"
-    },
-    {
-      "id": "6ada6246b4cdfecec48979ea",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Colony on Grove \u2013 Apple & Beech for VRF Systems and Heat Pumps (HUD Waiver #W-0000476)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "CITY OF WORCESTER",
-      "items": [
-        {
-          "product": "VRF Systems and Heat Pumps",
-          "naics": "333415"
-        }
-      ],
-      "amount_usd": 3275000.0,
-      "comment_deadline": "2026-11-16",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-City-of-Worchester-W-0000476.pdf",
-      "class": "Heating & cooling",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 485 Grove Street, Worcester, MA"
-    },
-    {
       "id": "6ae9ab6f26f4657801f90142",
       "title": "Wisconsin State Veteran Home Renovation- Electrical and Emergency Power Upgrades, LED Lighting in King, WI",
       "agency": "Department of Veterans Affairs",
@@ -875,25 +737,6 @@
       "comment_link": "https://www.usda.gov/sites/default/files/documents/healthy-acadia-maine-usda-proposed-nonavailability-waiver.pdf",
       "class": "Heating & cooling",
       "location": "Title of Project: Building Renovations Infrastructure Project Description and Location: The facility consists of a circa nineteenth-century cape style dwelling and its immediate property, including driveway, parking area, fenced-in back yard, and front yard. The property also has wooded and meadow areas. The house has shared kitchen, living room, and three-season porch areas, four shared bathrooms (three with showers and one w/ a tub) on the main floor, and one half-bath on the second floor. There are two office areas (for office staff, not residents), shared pantry spaces, and a shared laundry area. There are six dedicated areas (including some suites) used for residents\u2019 living quarters. One of the afore-mentioned offices is arranged to accommodate a resident if quarantining due to illness is required. The project is located on a 1.08-acre lot on Elm Street in Machias, Maine. Description of Project: Updates planned for the existing facilities including replacement windows, exterior doors, the installation of heat pumps (currently the building uses oil-fired hot water baseboard heat with no air conditioning), and installation of PV panels on the roof. Electrical systems will be updated to support the addition of heat pumps and PV panels."
-    },
-    {
-      "id": "6ab6c5e5dd27a2643b25ef54",
-      "title": "Nonavailability Waiver of Build America Buy America Act Requirements to the River City/Scotty Station project for (HUD Waiver #W-0000378)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "SACRAMENTO HOUSING AND REDEVELOPMENT AGENCY",
-      "items": [
-        {
-          "product": "Freight Elevator",
-          "naics": "333921"
-        }
-      ],
-      "amount_usd": 1950000.0,
-      "comment_deadline": "2026-11-05",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/River-City-Scotty-Station-Draft-Nonavailability-Waiver-W-0000378.pdf",
-      "class": "Elevators",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 1601 69th Street Sacramento, CA 95819"
     },
     {
       "id": "6ac91565ac3553e2999b4872",
@@ -1118,48 +961,6 @@
       "location": "The proposed project consists of the following major infrastructure activities: New built for affordable housing The proposed project location is: 3800 South Mason Street in Fort Collins, Colorado"
     },
     {
-      "id": "6ab3fb9db6998fc1c43dac74",
-      "title": "Nonavailability Waiver of Build America Buy America Act Requirements to the Apple Valley Olive Grove for a HVAC Mini-Split VRF System (HUD Waiver #W-0000229)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "SANTA ROSA, CITY OF",
-      "items": [
-        {
-          "product": "Ductless Split-System",
-          "naics": "333415"
-        }
-      ],
-      "amount_usd": 1082310.0,
-      "comment_deadline": "2026-11-04",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Santa-Rosa-W-0000229.pdf",
-      "class": "Heating & cooling",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing. The proposed project location is: 1945 Zinfandel Ave Santa Rosa, California 95403 (This project is located across numerous addresses on Apple Valley Lane, Papago Court, West Steele Lane and Zinfandel Avenue in Santa Rosa, California)."
-    },
-    {
-      "id": "6ab4f94912676896373b5d65",
-      "title": "W-0000244 Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the HUB32 Project for Wireless Electronic Lockets and HVAC Equipment",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "CITY OF CHICAGO",
-      "items": [
-        {
-          "product": "HVAC Equipment (air conditioners, VRF systems, and heat pumps))",
-          "naics": "333415"
-        },
-        {
-          "product": "Wireless Electronic Locksets (smart deadbolt and lever sets)",
-          "naics": "332510"
-        }
-      ],
-      "amount_usd": 10000000.0,
-      "comment_deadline": "2026-11-04",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/HUB32-Proposed-Nonavailability-Waiver.pdf",
-      "class": "Heating & cooling",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 136 North Kedzie Street, Chicago, IL 60624"
-    },
-    {
       "id": "6ac4ec00b2989851c22514a0",
       "title": "Build America, Buy America Act Proposed Project Specific Public Interest Waiver: Chaska Emergency Operations Center Project",
       "agency": "Department of Homeland Security",
@@ -1172,39 +973,6 @@
       "comment_link": "https://www.fema.gov/event/public-comment-proposed-public-interest-waiver-build-america-buy-america-act-chaska-emergency",
       "class": "unclassified",
       "location": "The Chaska Emergency Operations Center Project involved efforts to enhance and enable emergency responders to better serve and protect the public during emergency or disaster events, including through coordinated and enhanced incident management, response time, and recovery efficiency. This project was constructed at the City of Chaska Public Safety Facility in Chaska, Minnesota. The project included upgrading public safety infrastructure and strengthening emergency preparedness, coordination and response capabilities. The location is 44.804734\u00b0 N, -93.607224\u00b0 W. The project constructed and equipped an emergency operations center to support emergency management, preparedness, response, recovery and continuity-of-operations functions. The project enhances public safety infrastructure by providing dedicated facilities, communications capabilities and operational resources necessary for coordinated emergency response activities. The emergency operations center enables the police department, fire department, and other emergency responders to effectively manage incidents, improve interagency coordination, and provide critical services to residents during emergencies and disasters. The project also strengthens regional emergency management capabilities by supporting collaboration with neighboring jurisdictions and partner agencies."
-    },
-    {
-      "id": "6ac6a458dd5cd52c85e8cfd3",
-      "title": "Public Interest Waiver of Build America Buy America Act Requirements to the Mark Stebbins Community Center (HUD Waiver #W-0000331)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "WEST CLAREMONT CENTER FOR MUSIC AND THE ARTS",
-      "items": [],
-      "amount_usd": 2000000.0,
-      "comment_deadline": "2026-11-04",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Draft-Public-Interest-Waiver-Mark-Stebbins-Community-Center-W-0000331.pdf",
-      "class": "unclassified",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of a community center. The proposed project location is: 306 Kimball Street, Manchester, NH 03102"
-    },
-    {
-      "id": "6ac7e881c7a89659d9176364",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to Vita Nova Supportive Housing Project for Rear-Flow Floor-Mount Toilets (HUD Waiver #W-0000408)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "CITY OF OKLAHOMA CITY",
-      "items": [
-        {
-          "product": "Rear-Flow Floor-Mount Toilet",
-          "naics": "327110"
-        }
-      ],
-      "amount_usd": 1200000.0,
-      "comment_deadline": "2026-11-04",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Draft-Proposed-Nonavailability-Waiver-City-of-Oklahoma-City-W-0000408.pdf",
-      "class": "Plumbing & water",
-      "location": "The proposed project consists of the following major infrastructure activities: Adaptive reuse/rehabilitation of an existing property into a 76-unit permanent supportive housing development. The proposed project location is: 1800 E Reno Ave, Oklahoma City, OK 73117"
     },
     {
       "id": "6ac7ee727a97b04db50211db",
@@ -1240,71 +1008,6 @@
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Draft-Proposed-Nonavailability-Waiver-W-0000398-NC-Housing-Fin-Agency.pdf",
       "class": "Heating & cooling",
       "location": "The proposed project consists of the following major infrastructure activities: Rehabilitation of affordable housing The proposed project location is: 107 Edinburgh S Dr, Cary, NC, USA"
-    },
-    {
-      "id": "6ac80e9a86f1dfdc008c4d33",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Don Persson Renton Senior Activity Center for Split-system air conditioners and electric duct heating system (HUD Waiver #W-0000393)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "KING COUNTY DCHS",
-      "items": [
-        {
-          "product": "Split-System Air-Conditioners",
-          "naics": "333415"
-        },
-        {
-          "product": "Electric Duct Heating System",
-          "naics": "333415"
-        }
-      ],
-      "amount_usd": 199826.0,
-      "comment_deadline": "2026-11-04",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Draft-Proposed-Nonavailability-Waiver-W-0000393-King-County.pdf",
-      "class": "Heating & cooling",
-      "location": "The proposed project consists of the following major infrastructure activities: Renovation of senior center The proposed project location is: 211 Burnett Ave N, Renton, WA 98057"
-    },
-    {
-      "id": "6ace8e89268fb114a63c1734",
-      "title": "(W-0000347) Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Foundry Lofts for Fire Alarm system and Panelboards (includes power distribution panelboards, lighting and appliance panelboards, load centers, overcurrent protective devices)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "IOWA FINANCE AUTHORITY",
-      "items": [
-        {
-          "product": "Panelboards",
-          "naics": "335313"
-        },
-        {
-          "product": "Digital, Addressable Fire Alarm System",
-          "naics": "334290"
-        }
-      ],
-      "amount_usd": 1900000.0,
-      "comment_deadline": "2026-11-04",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Foundry-Lofts-W-0000347.pdf",
-      "class": "Electrical gear",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing. The proposed project location is: 509 SE 6th Street Des Moines, IA 50309."
-    },
-    {
-      "id": "6acef55ea5543f133e8319a9",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Harvest Acres Apartments 1 for Duct Free HVAC Units (HUD Waiver #W-0000475)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "NORTH DAKOTA HOUSING FINANCING AGENCY",
-      "items": [
-        {
-          "product": "Duct Free HVAC Units (Mini-Split Heat Pump System)",
-          "naics": "221330"
-        }
-      ],
-      "amount_usd": 3851597.67,
-      "comment_deadline": "2026-11-04",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Harvest-Acres-W-0000475.pdf",
-      "class": "Heating & cooling",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 2131 65th Ave S, Fargo, ND 58104"
     },
     {
       "id": "6acf36b73e4fb28de32cea03",
@@ -1371,72 +1074,6 @@
       "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-39",
       "class": "Heating & cooling",
       "location": "Description: Modernization of Cardinal Units 1 & 2: Enhancing Efficiency and Rural Energy Reliability Location: Cardinal Plant, 306 County Road 7E, Brilliant, Ohio - Catalyst modules designed to reduce nitrogen oxides (NOx) emissions from power generation combustion process. - Induced Draft Hub Rebuild Kit for Two Stage Variax Variable Pitch Axial Fan (\"ID Fan\") Model ANT-3584/2240B"
-    },
-    {
-      "id": "6ad09474b7c35079d0e1a304",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the 36-Unit Multifamily General Occupancy Affordable Housing Development for Engle Court apartments for Mini Split Air Conditioners (HUD Waiver #W-0000318)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "NORTH DAKOTA HOUSING FINANCING AGENCY",
-      "items": [
-        {
-          "product": "Mini Split Air Conditioners (Indoor & outdoor units)",
-          "naics": "333415"
-        }
-      ],
-      "amount_usd": 3174833.0,
-      "comment_deadline": "2026-11-04",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Engle-Court-W-0000318.pdf",
-      "class": "Heating & cooling",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing. The proposed project location is: Lot 2, Block 1, Tollberg Shores Second Addition, Minot, ND 58701"
-    },
-    {
-      "id": "6ab2eb7dca17a5e6a3429d51",
-      "title": "W-0000184 Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements for the Broadway Apartments and Humboldt Village for Elevator, HVAC, Plumbing and accessories, Electrical Panels, Fire Suppression systems, and Door Hardware",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "CITY OF CHICAGO",
-      "items": [
-        {
-          "product": "Door Hardware",
-          "naics": "332510"
-        },
-        {
-          "product": "Electrical Panel Boards and Components",
-          "naics": "335313"
-        },
-        {
-          "product": "Elevators",
-          "naics": "333921"
-        },
-        {
-          "product": "Fire Suppression System- Sprinkler Equipment and Fittings",
-          "naics": "333998"
-        },
-        {
-          "product": "HVAC Split/VRF System",
-          "naics": "333415"
-        },
-        {
-          "product": "Vitreous China/Ceramic",
-          "naics": "327110"
-        },
-        {
-          "product": "Faucets and Fittings",
-          "naics": "332913"
-        },
-        {
-          "product": "Plumbing Pumps and Mechanical",
-          "naics": "333991"
-        }
-      ],
-      "amount_usd": 17066002.0,
-      "comment_deadline": "2026-11-03",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Broadway-Apartments-W-0000184.pdf",
-      "class": "Plumbing & water",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 5853 North Broadway Chicago, IL,60660 and 1417 N Talman Ave, Chicago, IL 60622"
     },
     {
       "id": "6abe1eb05458d78af1c48199",
@@ -1771,37 +1408,6 @@
       "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing. The proposed project location is: 1850 S Chambers Road, Aurora CO."
     },
     {
-      "id": "6a9be885ea9a6a3a0a4da5bb",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Simpson Crossing Project for HVAC Equipment, Plumbing Fixtures and Accessories, Electronic Door Locks, and Lighting and Wiring Devices (HUD Waiver #W-0000230)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "CITY OF KISSIMMEE, A MUNICIPAL CORPORATION",
-      "items": [
-        {
-          "product": "W-0000230 HVAC Equipment",
-          "naics": "333415"
-        },
-        {
-          "product": "W-0000320 -Plumbing Fixtures & Accessories",
-          "naics": "238220"
-        },
-        {
-          "product": "W-0000362 Electronic Door Locks",
-          "naics": "332510"
-        },
-        {
-          "product": "W-0000363 - Lighting and Wiring Devices",
-          "naics": "335131"
-        }
-      ],
-      "amount_usd": 460000.0,
-      "comment_deadline": "2026-10-08",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Draft-Proposed-Nonavailability-Waiver-W-0000230-Kissimmee-Simpson-Crossings.pdf",
-      "class": "Heating & cooling",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing in City of Kissimmee, Osceola County, FL. The proposed project location is: City of Kissimmee, Osceola County, FL."
-    },
-    {
       "id": "6aa10010b96d991a52413c15",
       "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Camino De Salud Affordable Housing Project for Ductless Mini Split Heat Pumps (HUD Waiver #W-0000238)",
       "agency": "Department of Housing and Urban Development",
@@ -1819,131 +1425,6 @@
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Draft-Proposed-Nonavailability-Waiver-W-0000238-Camino-de-salud.pdf",
       "class": "Heating & cooling",
       "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing. The proposed project location is: 11432 North Ventura Avenue, Ojai, CA"
-    },
-    {
-      "id": "6aa196d0e72889d285e2bdd5",
-      "title": "W-0000203 Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the City of Fort Collins for Windtrail Park Apts for Hardware Package, Flooring, HVAC, Windows, Plumbing and accessories, Electrical, Lighting, and Irrigation",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "CITY OF FORT COLLINS",
-      "items": [
-        {
-          "product": "Hardware Package",
-          "naics": "332510"
-        },
-        {
-          "product": "Drywall/Fasteners",
-          "naics": "332722"
-        },
-        {
-          "product": "Flooring Package",
-          "naics": "423840"
-        },
-        {
-          "product": "Window Treatments & Hardware Package",
-          "naics": "332510"
-        },
-        {
-          "product": "Plumbing & Accessories Package",
-          "naics": "327110"
-        },
-        {
-          "product": "HVAC Package",
-          "naics": "333413"
-        },
-        {
-          "product": "Electrical Package",
-          "naics": "335313"
-        },
-        {
-          "product": "Lighting Package",
-          "naics": "335132"
-        },
-        {
-          "product": "Irrigation Package",
-          "naics": "332919"
-        }
-      ],
-      "amount_usd": 1000000.0,
-      "comment_deadline": "2026-10-08",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Draft-Proposed-Nonavailability-Waiver-W-0000203-Fort-Collins-Windtrail-Park.pdf",
-      "class": "Plumbing & water",
-      "location": "The proposed project consists of the following major infrastructure activities: Rehabilitation of affordable housing The proposed project location is: 2120 Bridgefield Lane and 945 Rolland Moore Drive in Fort Collins, Colorado."
-    },
-    {
-      "id": "6a8937fb0614692999ac7606",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Poverello Center for Plumbing Materials (HUD Waiver # W-0000162)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "CITY OF MISSOULA",
-      "items": [
-        {
-          "product": "Wall Mount Lavatory & ADA Wall Mount Lavatory",
-          "naics": "238220"
-        },
-        {
-          "product": "Single Stainless Steel Sink",
-          "naics": "238220"
-        },
-        {
-          "product": "Single Stainless Steel Sink Faucets",
-          "naics": "238220"
-        },
-        {
-          "product": "Mixing Valve",
-          "naics": "238220"
-        },
-        {
-          "product": "Water Main Backflows",
-          "naics": "238220"
-        },
-        {
-          "product": "Threaded Bronze Wye Strainers (1\u201d and 2\u201d)",
-          "naics": "238220"
-        },
-        {
-          "product": "Pressure Reducing Valve",
-          "naics": "238220"
-        },
-        {
-          "product": "Balancing Valve",
-          "naics": "238220"
-        },
-        {
-          "product": "Balancing Valve Adapter",
-          "naics": "238220"
-        },
-        {
-          "product": "Condensate Drain Line Adapter",
-          "naics": "238220"
-        }
-      ],
-      "amount_usd": 520234.0,
-      "comment_deadline": "2026-10-07",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Missoula-W-0000162-Plumbing-Materials.pdf",
-      "class": "Heating & cooling",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 1010 W Broadway St, Missoula, MT 59802"
-    },
-    {
-      "id": "6aa8af74e20be7966801ccf8",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the for Topeka Senior Villas #W-0000182 for Vertical Heat Pumps",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "KANSAS HOUSING RESOURCES CORP",
-      "items": [
-        {
-          "product": "Vertical Heat Pump",
-          "naics": "333415"
-        }
-      ],
-      "amount_usd": 1500000.0,
-      "comment_deadline": "2026-10-07",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Draft-Nonavailability-Waiver-Topeka-Senior.pdf",
-      "class": "Heating & cooling",
-      "location": "The proposed project consists of the following major infrastructure activities: New built for affordable housing The proposed location is: 1530 SW Arvonia Place and SW 17th Street, Topeka, KS 66615"
     },
     {
       "id": "6aa164bad8fc87bcee53c682",
@@ -2257,57 +1738,6 @@
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailabiltiy-Waiver-W-0000290-Montana.pdf",
       "class": "Heating & cooling",
       "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 515 S Moorehead Ave, Miles City, MT 59301"
-    },
-    {
-      "id": "6a91e75a0f9677922d44dac9",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Columbia Renaissance Square III Affordable Housing Development for Water Cooler, Supply Lines, Floor Sink, Circulator Pump, RPZ, and ADA Signaling (HUD Waiver #W-0000351)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "CITY OF FORT WORTH",
-      "items": [
-        {
-          "product": "Water Cooler",
-          "naics": "326191"
-        },
-        {
-          "product": "Water Closet Supply Lines",
-          "naics": "326191"
-        },
-        {
-          "product": "Dishwasher Supply Lines",
-          "naics": "326191"
-        },
-        {
-          "product": "Floor Maintenance Sink",
-          "naics": "326191"
-        },
-        {
-          "product": "Laundry Faucet",
-          "naics": "326191"
-        },
-        {
-          "product": "Circulator Pump",
-          "naics": "238220"
-        },
-        {
-          "product": "Aquastat Kit",
-          "naics": "238220"
-        },
-        {
-          "product": "Signaling Devices",
-          "naics": "238210"
-        },
-        {
-          "product": "RPZ Watts 1-1/2",
-          "naics": "326191"
-        }
-      ],
-      "amount_usd": 8023547.0,
-      "comment_deadline": "2026-09-25",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-W-0000351-Fort-Worth.pdf",
-      "class": "Plumbing & water",
-      "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 2757 Moresby Street, Fort Worth, Texas, 76105"
     },
     {
       "id": "6a9702365ab993745384855f",
