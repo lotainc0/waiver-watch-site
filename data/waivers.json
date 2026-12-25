@@ -2,7 +2,8 @@
   "generated": "2026-12-24",
   "source": "https://www.madeinamerica.gov/media/waivers/ffa-waivers.csv",
   "counts": {
-    "under_consideration": 52,
+    "under_consideration": 32,
+    "agency_checked": 19,
     "comment_open": 4,
     "open_in_scope": 2
   },
@@ -22,6 +23,7 @@
       "comment_deadline": "2026-12-27",
       "comment_open": true,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://www.commerce.gov/oam/build-america-buy-america",
       "class": "Telecom & IT",
       "location": ""
@@ -53,6 +55,7 @@
       "comment_deadline": "2026-12-30",
       "comment_open": true,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.epa.gov/baba/build-america-buy-america-baba-act-waivers-open-public-comment",
       "class": "Building controls",
       "location": "Under CEO's PRG grant, a subaward with Intermountain Health will replace an obsolete and unsupported HVAC control system at the Saint Joseph Hospital Medical Specialty Clinic (MSC) in Denver, Colorado that houses critical healthcare tenants, including the Birthing Center of Denver and Children\u2019s Hospital specialty suites."
@@ -72,6 +75,7 @@
       "comment_deadline": "2027-01-06",
       "comment_open": true,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Draft-Proposed-Nonavailability-Waiver-Kane-County-W-0000481.pdf",
       "class": "Other",
       "location": "The proposed project consists of the following major infrastructure activities: Construction of graphite sphere fountain. The proposed project location is: The location is to the east of Willow Way near the intersection with Fairview Drive in North Aurora."
@@ -86,6 +90,7 @@
       "comment_deadline": "2027-01-07",
       "comment_open": true,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://public-inspection.federalregister.gov/2026-24793.pdf",
       "class": "unclassified",
       "location": ""
@@ -94,7 +99,7 @@
       "id": "6a43980152260207b9070bef",
       "title": "Arizona State Veteran Home Renovation- HVAC Replacement in Tucson, AZ",
       "agency": "Department of Veterans Affairs",
-      "buyer": "TRANSPORTATION, MICHIGAN DEPARTMENT OF PASSENGER TRANSPORTATION DIVSION",
+      "buyer": "",
       "items": [
         {
           "product": "VRF HVAC System",
@@ -105,6 +110,7 @@
       "comment_deadline": "2026-12-17",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://department.va.gov/wp-content/uploads/2026/12/Public-Comment-Waiver-Arizona-State-Veteran-Home-Renovation-Heating-Ventilation.pdf",
       "class": "Heating & cooling",
       "location": "Arizona State Veteran Home Renovation- HVAC Replacement. ADVS proposes to replace the existing HVAC systems that are beyond the manufacturer\u2019s expected life span with VRF HVAC systems at the Arizona Veteran Home in Tucson, AZ."
@@ -124,6 +130,7 @@
       "comment_deadline": "2026-12-17",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://www.usda.gov/sites/default/files/documents/livingston-hospital-lexington-ky-hvac-vrf-ductless-split-usda-proposed-waiver.pdf",
       "class": "Heating & cooling",
       "location": "he proposed project consists of the following major infrastructure activities: Building Construction (Addition and renovation) - 56,500 sq. ft. new addition (Nursing Unit, Emergency, Imaging, Surgery) and 5,400 sq. ft. renovation (Oncology & Pharmacy)"
@@ -143,6 +150,7 @@
       "comment_deadline": "2026-11-28",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://epa.gov/",
       "class": "Plumbing & water",
       "location": "This portion of the Lewis & Clark Regional Water System Connection Project includes improvements at the West Reservoir facility near the intersection of 26th Street and Interstate 29. The improvements will include necessary pipe, fittings, automated valving, controls, SCADA, and instrumentation needed to effectively move water from the City's high-pressure zone into the City's reduced pressure zone in the central part of the City."
@@ -162,6 +170,7 @@
       "comment_deadline": "2026-11-25",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.epa.gov/baba/build-america-buy-america-baba-act-waivers-open-public-comment",
       "class": "Vehicles & machinery",
       "location": "Compost Collective KC is improving their infrastructure for waste hauling and processing. They currently collect 2.48M lbs annually. Their farm-to-table, table-to-farm model includes collections for both residential and commercial, community bins and \u201cbin-swap\u201d locations. Organics are collected and processed into high-nutrient finished compost on farms. Compost Collective KC is a subaward recipient to Kansas City, MO\u2019s SWIFR grant for hauling/collections and processing equipment. The trommel screen is a necessary piece of equipment in scaling of Compost Collective KC to handle more food waste. As volume increases in food waste collection, the need to remove non-compostable items also increases. Screening equipment is an industry standard and needs to be implemented at an appropriate scale for on-farm composting. This equipment will increase the efficiency of the composting operation and support the expansion of food waste initiatives."
@@ -213,6 +222,7 @@
       "comment_deadline": "2026-11-24",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-AR-Develop-Fin-Auth-W-0000445.pdf",
       "class": "Electrical gear",
       "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: Springdale, Arkansas"
@@ -221,7 +231,7 @@
       "id": "6ae4fbcad4988a271fdac603",
       "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Redevelopment of Campello for Load Center/Circuit Breaker, Fire Alarm System, and VRF Systems (HUD Waiver #W-0000343)",
       "agency": "Department of Housing and Urban Development",
-      "buyer": "EXECUTIVE OFFICE OF HOUSING AND LIVABLE COMMUNITIES",
+      "buyer": "",
       "items": [
         {
           "product": "Load center/circuit breaker",
@@ -240,6 +250,7 @@
       "comment_deadline": "2026-11-24",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Exec-Office-of-Housing-W-0000343.pdf",
       "class": "Heating & cooling",
       "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 1380 Main Street, Brockton Massachusetts 02301"
@@ -283,6 +294,7 @@
       "comment_deadline": "2026-11-24",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-Park-Place-W-0000272.pdf",
       "class": "Heating & cooling",
       "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing The proposed project location is: 13930 Gain Street, Oregon City, OR 97045"
@@ -291,7 +303,7 @@
       "id": "6aea8a03bba901a3a84ac943",
       "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the Blossom Commons for Door Hardware, Specialties, Plumbing, HVAC Equipment, Electrical & Low Voltage, Fire Alarm System Packages (HUD Waiver #W-0000406)",
       "agency": "Department of Housing and Urban Development",
-      "buyer": "ADAMS, COUNTY OF",
+      "buyer": "",
       "items": [
         {
           "product": "Door Hardware",
@@ -326,6 +338,7 @@
       "comment_deadline": "2026-11-24",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/NONAVAILABILITY-Blossom-Commons-W-0000406-MINUS-CCTV.pdf",
       "class": "Telecom & IT",
       "location": "The proposed project consists of the following major infrastructure activities: Construction of affordable housing. The proposed project location is: 9145 Eaton Street in Westminster, Colorado."
@@ -345,6 +358,7 @@
       "comment_deadline": "2026-11-24",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-City-of-Winston-Salem-W-0000490.pdf",
       "class": "Plumbing & water",
       "location": "The proposed project consists of the following major infrastructure activities: Construction of public roadways and sidewalks, water and sanitary sewer infrastructure, storm drainage, and related publicly owned improvements. The proposed project location is: 1135 E. 15th Street, Winston-Salem, NC 27105"
@@ -359,6 +373,7 @@
       "comment_deadline": "2026-11-23",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://www.federalregister.gov/documents/2026/10/23/2026-21634/general-applicability-public-interest-waiver-to-indian-tribes-proposed-extension-of-manufactured",
       "class": "unclassified",
       "location": ""
@@ -414,6 +429,7 @@
       "comment_deadline": "2026-11-04",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Switchgrass-W-0000358-Draft-waiver.pdf",
       "class": "Plumbing & water",
       "location": "The proposed project consists of the following major infrastructure activities: New built for affordable housing The proposed project location is: 3800 South Mason Street in Fort Collins, Colorado"
@@ -422,7 +438,7 @@
       "id": "6ac7ee727a97b04db50211db",
       "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the MacGregor Village Apartments for Bath Accessories, Mailboxes, HVAC, Hardware, Plumbing Fixtures, and Lighting Fixtures (HUD Waiver #W-0000398).",
       "agency": "Department of Housing and Urban Development",
-      "buyer": "NORTH CAROLINA HOUSING FINANCE AGENCY",
+      "buyer": "",
       "items": [
         {
           "product": "Bath Accessories and Mailbox Assemblies",
@@ -449,32 +465,10 @@
       "comment_deadline": "2026-11-04",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Draft-Proposed-Nonavailability-Waiver-W-0000398-NC-Housing-Fin-Agency.pdf",
       "class": "Heating & cooling",
       "location": "The proposed project consists of the following major infrastructure activities: Rehabilitation of affordable housing The proposed project location is: 107 Edinburgh S Dr, Cary, NC, USA"
-    },
-    {
-      "id": "6ad0210d023bf55eabc3ebe2",
-      "title": "Project-Specific Nonavailability Waiver for ID Fan Hub Rebuild Kit and Selective Catalytic Reduction Catalyst Modules",
-      "agency": "Department of Energy",
-      "buyer": "BUCKEYE POWER, INC.",
-      "items": [
-        {
-          "product": "SCR Catalyst",
-          "naics": "423610"
-        },
-        {
-          "product": "Induced Draft Fan Hub Rebuild Kit",
-          "naics": "333413"
-        }
-      ],
-      "amount_usd": 34000000.0,
-      "comment_deadline": "2026-11-04",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-39",
-      "class": "Heating & cooling",
-      "location": "Description: Modernization of Cardinal Units 1 & 2: Enhancing Efficiency and Rural Energy Reliability Location: Cardinal Plant, 306 County Road 7E, Brilliant, Ohio - Catalyst modules designed to reduce nitrogen oxides (NOx) emissions from power generation combustion process. - Induced Draft Hub Rebuild Kit for Two Stage Variax Variable Pitch Axial Fan (\"ID Fan\") Model ANT-3584/2240B"
     },
     {
       "id": "6ac8bc355152049ff49bd103",
@@ -491,6 +485,7 @@
       "comment_deadline": "2026-11-03",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.epa.gov/system/files/documents/2026-10/spc-baltimore_nonavailability_waiver-olem.pdf",
       "class": "Plastics & chemicals",
       "location": "The City will develop a scalable composting facility co-located with the new East Side Transfer Station at Bowley\u2019s Lane. The compost facility is intended to serve as the first phase of the City\u2019s broader organics diversion strategy and is designed to provide long-term scalability for future expansion. The facility will allow for increased collection of organic materials and access to improved materials management infrastructure for communities in Baltimore. This project will result in the production of compost from about 12,000 tons of organic matter from landfill and incineration streams, as well as four to five full-time jobs. At full capacity, the composting system will be capable of processing 15,800 tons of organic matter."
@@ -510,6 +505,7 @@
       "comment_deadline": "2026-10-29",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.epa.gov/system/files/documents/2026-10/solicitation-of-public-comment-for-port-of-philadelphia-ship-to-shore-nonavailability-waiver.pdf",
       "class": "Vehicles & machinery",
       "location": "PhilaPort is investing in infrastructure modernization to enhance operational capacity and competitiveness, including a current initiative for the procurement of ship-to-shore cranes using EPA Clean Ports Program grant funds. PhilaPort\u2019s Strategic Transition to Electrify the Port of Philadelphia (STEPP)-#5Y-953A0066 Project includes the purchase and installation of two ship-to-shore electric gantry cranes at the Tioga Marine Terminal in Philadelphia."
@@ -533,6 +529,7 @@
       "comment_deadline": "2026-10-22",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.epa.gov/baba/build-america-buy-america-baba-act-waivers-open-public-comment",
       "class": "Electrical gear",
       "location": "Summary Proposed Waiver: The Environmental Protection Agency is soliciting comments regarding whether to issue a project waiver of the manufactured products requirements of section 70914 of the BABA included in the Infrastructure Investment and Jobs Act (Pub. L. No. 117-58), for the below listed products used in an infrastructure project funded through the Drinking Water State Revolving Fund. Waiver Type: Nonavailability of compliant products in sufficient and reasonably available quantities or of satisfactory quality. Waiver Level and Scope: Project level waiver for a single project. No other project will utilize the waiver. Proposed Waiver Description: Project specific nonavailability waiver of BABA requirements to the Town of Barnstable, MA, for UV-oxidation system and natural gas generators for the Straightway Water Treatment Facility Project. Project Summary: The project includes the expansion and improvement to the Straightway Water Treatment Plant, the Hyannisport Pump Station, and the Simmons Pond Pump Station, all owned by the Town of Barnstable. The purpose of the project is to construct a new water treatment facility to expand treatment capacity and to accommodate the advanced treatment processes required to meet current drinking water standards. Current groundwater sources are contaminated with 1,4 dioxane among other emerging contaminants. 1,4-dioxane is a regulated drinking water contaminant in Massachusetts and conventional drinking water treatment processes are generally ineffective for its removal. To meet applicable regulatory requirements and ensure protection of public health, the proposed project includes advanced oxidation treatment specifically for 1,4-dioxane destruction. The UV-oxidation system is required to treat the contaminants, and the natural gas generators will be used to power the new treatment processes. Length of the waiver: From the effective date of the final waiver until project competition which is estimated to be December 31, 2029."
@@ -547,70 +544,36 @@
       "comment_deadline": "2026-10-20",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.epa.gov/system/files/documents/2026-10/granite-falls-pub-int-spc-and-request.pdf",
       "class": "unclassified",
       "location": "This project is taking place in Granite Falls, Washington at the wastewater treatment plant owned and operated by the Applicant. Upgrades to the facility will ensure that the Applicant meets its discharge permit conditions, protects wildlife that rely on the receiving water, and expands the facility\u2019s capacity. Improvements will include new oxidation ditches with diffused aeration ultraviolet disinfection and tertiary filtration; effluent cooling towers; solids handling equipment; high efficiency blowers and supervisory control and data acquisition; and a new administration building and laboratory."
     },
     {
-      "id": "6aa164bad8fc87bcee53c682",
-      "title": "Proposed Project Specific Non-Availability Waiver for Advanced Metering Infrastructure (AMI) Technology - Rappahannock Electric Cooperative",
-      "agency": "Department of Energy",
-      "buyer": "RAPPAHANNOCK ELECTRIC COOPERATIVE",
+      "id": "6a90890ad6e51b4be982ed60",
+      "title": "UNDER EVALUATION: Project-Specific Nonavailability Waiver of Build America, Buy America Act Manufactured Product Requirements to the City of Vicksburg, Mississippi for Smart Water Meters",
+      "agency": "Environmental Protection Agency",
+      "buyer": "City of Vicksburg",
       "items": [
         {
-          "product": "Landis + Gyr Network Gateway",
-          "naics": "221122"
-        },
-        {
-          "product": "RF Revelo E360 2S-SD",
-          "naics": "221122"
-        },
-        {
-          "product": "RF Revelo E360 1S-SD",
-          "naics": "221122"
-        },
-        {
-          "product": "RF Revelo E360 12S-SD",
-          "naics": "221122"
-        },
-        {
-          "product": "RF Revelo E660 C&I (Forms 3S, 4S)",
-          "naics": "221122"
-        },
-        {
-          "product": "RF Revelo E660 C&I (Forms 5S, 6S, 8/9S)",
-          "naics": "221122"
-        },
-        {
-          "product": "RF Revelo E660 C&I (Form 15/16SE)",
-          "naics": "221122"
-        },
-        {
-          "product": "Landis+Gyr Network Gateway",
-          "naics": "221122"
-        },
-        {
-          "product": "Landis + Gyr RF Router and Kit with 20-foot cable",
-          "naics": "221122"
-        },
-        {
-          "product": "Landis + Gyr Gridstream Mobile Radio (RF Field Tool Kit)",
-          "naics": "221122"
+          "product": "AMI Smart Water Meter",
+          "naics": "334513"
         }
       ],
-      "amount_usd": 38162015.0,
-      "comment_deadline": "2026-10-02",
+      "amount_usd": 6000000.0,
+      "comment_deadline": "2026-10-09",
       "comment_open": false,
       "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-36",
+      "agency_checked": true,
+      "comment_link": "https://www.epa.gov/system/files/documents/2026-09/vicksburg-ms-water-meters.pdf",
       "class": "Meters & instruments",
-      "location": "The proposed project consists of the following major infrastructure activities: Public Utility District No. 1 of Snohomish County\u2019s Secure Modern Automated and Reliable The total infrastructure project include the installation of Advanced Metering Infrastructure (AMI), 224 miles of fiber, and substation security cameras throughout REC's 22-county service territory in Virginia. The proposed project location is: Virginia counties: Albemarle, Caroline, Clarke, Culpeper, Essex, Fauquier, Frederick, Goochland, Greene, Hanover, King & Queen, King William, Louisa, Madison, Orange, Page, Rappahannock, Rockingham, Shenandoah, Spotsylvania, Stafford, and Warren."
+      "location": "The project, taking place in Vicksburg, Mississippi, includes the furnishing of specified AMI smart water meters, software, hardware, and radios/transmitters. The existing water meters were installed over 20 years ago and need replacement. These water meters are contributing to inaccurate readings, inefficiencies in the Applicant\u2019s management of its system, and unaccounted for water loss. By undertaking this project, the Applicant aims to improve the community\u2019s water infrastructure, increasing operational efficiency, reliability, and capacity of the system for existing and future service needs."
     },
     {
       "id": "6a3f4c4afed2daa5a0459046",
       "title": "Idaho State Veteran Home in Boise, Idaho 122-Bed Skilled Nursing Care Replacement Facility",
       "agency": "Department of Veterans Affairs",
-      "buyer": "TRANSPORTATION, MICHIGAN DEPARTMENT OF PASSENGER TRANSPORTATION DIVSION",
+      "buyer": "",
       "items": [
         {
           "product": "Access Doors: Ceiling-Mounted Access Doors and Panels",
@@ -653,134 +616,10 @@
       "comment_deadline": "2026-09-30",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://department.va.gov/wp-content/uploads/2026/09/Public-Comment-BABAA-Waiver-FAI-Boise-11SEP2026.pdf",
       "class": "Other",
       "location": "Project Summary: The State of Idaho\u2019s Division of Veterans Services (IDVS) is constructing a 122-Bed Skilled Nursing Care Facility at 320 Collins Road, Boise, ID to replace the existing 1965 State Veterans Home in Boise, ID with a new four-story, 150,797 square feet facility. The existing skilled nursing care facility is an outdated, institutional model of senior skilled nursing care with two, dual occupancy resident rooms sharing a jack-and-jill bathroom. The building systems and infrastructure are aging with many at the end of their serviceable lives. The new facility will follow VA\u2019s Small House Model Design Guide, the current model of care for skilled nursing facilities, to provide a more home-like environment. Design for this project began in August 2019, with final drawings and specifications completed in February 2024. Throughout this period, the State has worked diligently to meet all Federal grant requirements necessary to qualify for Federal Financial Assistance (FFA). This included incorporating Build America, Buy America Act (BABAA) requirements mid\u2011design following the introduction of new statutory obligations. The design team conducted extensive research on all specified products to assess BABAA compliance. These efforts resulted in the issuance of a BABAA waiver on May 27, 2025. While the Memorandum of Agreement for FFA between IDVS and VA is still being finalized, the State elected to proceed with construction using State funds to avoid project delays. The State continues to apply domestic-preference requirements during construction; however, the contractor has identified additional items for which no domestically manufactured, BABAA\u2011compliant products meeting the project\u2019s technical specifications can be located. No purchases of these items have been made to date."
-    },
-    {
-      "id": "6a84b3d7d39d9f5baa359213",
-      "title": "Proposed Project-Specific Non-availability Waiver for Advance Metering Infrastructure (AMI) Technologies - North Dakota Industrial Commission",
-      "agency": "Department of Energy",
-      "buyer": "NORTH DAKOTA INDUSTRIAL COMMISSION",
-      "items": [
-        {
-          "product": "C2SXD 1S CL100 240V w/ Disconnect w/ Software Installed",
-          "naics": "334290"
-        },
-        {
-          "product": "C2SXD 2S CL200 240V w/ Disconnect w/ Software Installed",
-          "naics": "334290"
-        },
-        {
-          "product": "C1SX 2S CL320 240V w/ Software Installed",
-          "naics": "334290"
-        },
-        {
-          "product": "C1SX 4S CL20 w/ Software Installed",
-          "naics": "334290"
-        },
-        {
-          "product": "Centron Poly 3 - 16S CL200 w/ Software Installed",
-          "naics": "334290"
-        },
-        {
-          "product": "Centron Poly 3 - 2S CL200 w/ Software Installed",
-          "naics": "334290"
-        },
-        {
-          "product": "Centron Poly 3 - 16S CL320 w/ Software Installed",
-          "naics": "334290"
-        },
-        {
-          "product": "Centron Poly 3 - 8/9S CL20 w/ Software Installed",
-          "naics": "334290"
-        },
-        {
-          "product": "Centron Poly 3 - 4S CL20 w/ Software Installed",
-          "naics": "334290"
-        },
-        {
-          "product": "RT-4250 Cellular Gateway",
-          "naics": "334290"
-        }
-      ],
-      "amount_usd": 240917.36,
-      "comment_deadline": "2026-09-26",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-33",
-      "class": "Meters & instruments",
-      "location": "The City of Northwood is planning to replace approximately 835 electrical meters as part of a critical upgrade to Advanced Metering Infrastructure (AMI). This project includes the installation of new AMI hardware and software, along with comprehensive training for city staff to ensure effective and sustainable operation of the modernized system. The proposed project location is Northwood, North Dakota."
-    },
-    {
-      "id": "6a8db5098a41b73abca1d7ed",
-      "title": "(Ava) Proposed Project-Specific Nonavailability Waiver for Battery Energy Storage Systems",
-      "agency": "Department of Energy",
-      "buyer": "AVA COMMUNITY ENERGY AUTHORITY",
-      "items": [
-        {
-          "product": "Battery Energy Storage System",
-          "naics": "335910"
-        }
-      ],
-      "amount_usd": 2000000.0,
-      "comment_deadline": "2026-09-26",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/sites/default/files/2026-09/BABA%202026-35%20%28Ava%29%20Draft%20Waiver%20for%20Public%20Comment%208.13.26.pdf",
-      "class": "Electrical gear",
-      "location": "This is a Congressionally-directed spending project. The Hayward Municipal Critical Facility Resilience project will power key sites designated to serve the community in a time of emergency with resilient power. The main fire station and the City's corporation yard will be outfitted with solar panels and batteries that will operate on a day-to-day basis in addition to providing electricity during a grid outage. Given current technology, supply chain challenges, the high cost of energy storage, and the public-serving nature of the investment, it is difficult to develop a revenue model that allows cost effectiveness of such a project. This award will help offset these costs for Ava and the City of Hayward."
-    },
-    {
-      "id": "6a97fa73798b243544111a1c",
-      "title": "Proposed Project-Specific Non-availability Waiver for Advanced Metering Infrastructure (AMI) Technologies - California Energy Commission",
-      "agency": "Department of Energy",
-      "buyer": "STATE OF CALIFORNIA ENERGY COMMISSION",
-      "items": [
-        {
-          "product": "AMI Meter - 2S CL 200 AMI Meter",
-          "naics": "334515"
-        },
-        {
-          "product": "Firewall: PA-410R and possible 500-series",
-          "naics": "334220"
-        },
-        {
-          "product": "Ethernet Access Point: 200-005800, Satellite Terminal for use with Ethernet AP",
-          "naics": "334220"
-        },
-        {
-          "product": "Ethernet Access Point: 200-005001 Access Point 5.0, Ethernet, USA",
-          "naics": "334220"
-        },
-        {
-          "product": "Relay Meter Network: 210-005000 Relay 5.0, USA",
-          "naics": "334220"
-        },
-        {
-          "product": "Satellite Terminal: Network Provider Performance Kit",
-          "naics": "334220"
-        },
-        {
-          "product": "Netwwork Provider Mini Kit",
-          "naics": "334220"
-        },
-        {
-          "product": "Routers & Accessories IR1101 & Antennae",
-          "naics": "334220"
-        },
-        {
-          "product": "Routers & Accessories IR3300 & Antennae",
-          "naics": "334220"
-        }
-      ],
-      "amount_usd": 12372528.0,
-      "comment_deadline": "2026-09-26",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-34",
-      "class": "Meters & instruments",
-      "location": "PacifiCorp requests this waiver to support the deployment of Advanced Metering Infrastructure (AMI) meters across PacifiCorp\u2019s northern California service territory. Approximately 450 advanced meters will be deployed to improve communication backhaul coverage, paired with the installation of approximately 40 devices with remote connectivity to enhance situational awareness capabilities across the service area. These devices provide enhanced situational awareness for improved outage detection and restoration prior to customer calls using high impedance fault location by more accurately pinpointing energized, downed conductors. This project is a key component of PacifiCorp\u2019s grid modernization strategy. AMI meters enable advanced functions such as real-time outage detection and voltage monitoring. These capabilities are essential to meeting California\u2019s regulatory requirements for system resiliency and to achieving broader federal and state infrastructure modernization objectives. The proposed project location: Northern California"
     },
     {
       "id": "6765a32304925a72980f64b6",
@@ -797,389 +636,30 @@
       "comment_deadline": "2026-09-02",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://www.federalregister.gov/d/2026-16812",
       "class": "Vehicles & machinery",
       "location": ""
     },
     {
-      "id": "6a7c76733ceb6103368e2ce5",
-      "title": "Project-Specific Nonavailability Waiver of Build America Buy America Act Requirements to the MacArthur Senior Flats Affordable Housing Project for Heat Pumps and Fire Alarm Devices (HUD Waiver #W-0000240)",
-      "agency": "Department of Housing and Urban Development",
-      "buyer": "CITY OF PEORIA",
-      "items": [
-        {
-          "product": "Compact Mini-Split Crossover Heat Pumps",
-          "naics": "333415"
-        },
-        {
-          "product": "Fire Alarm Devices",
-          "naics": "334290"
-        }
-      ],
-      "amount_usd": 747427.0,
-      "comment_deadline": "2026-09-01",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.hud.gov/sites/default/files/Main/documents/Proposed-Nonavailability-Waiver-City-of-Peoria-W-0000240.pdf",
-      "class": "Heating & cooling",
-      "location": "Construction of affordable housing. The proposed project location is: 901 W McBean St., Peoria, IL 61605."
-    },
-    {
-      "id": "6a1f7c103f95b51477b73178",
-      "title": "Project Specific Non -availability Waiver For Building Automation Controls and LED Fixtures - City of Richmond",
-      "agency": "Department of Energy",
-      "buyer": "THE SCHOOL BOARD OF THE CITY OF RICHMOND",
-      "items": [
-        {
-          "product": "Lighting Controls",
-          "naics": "334512"
-        },
-        {
-          "product": "Power controls",
-          "naics": "333415"
-        },
-        {
-          "product": "Lighting Fixtures",
-          "naics": "335132"
-        }
-      ],
-      "amount_usd": 15000000.0,
-      "comment_deadline": "2026-08-28",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/sites/default/files/2026-08/BABA%202026-28%20%28RAS%20-%20City%20of%20Richmond%29%20Draft%20v.4%20Waiver%20for%20Public%20Comment%207.20.26.pdf",
-      "class": "Heating & cooling",
-      "location": "The infrastructure activity is funding multiple energy efficiency measures to twenty-two schools. Included in the measures are: LED lighting and Controls, \u2013 see building specifics below. Each measure represents key upgrades that deliver energy efficiency, occupant health and safety, and improved air quality."
-    },
-    {
-      "id": "6a5b319aff75f1e68bab0ad6",
-      "title": "Project-Specific Non-availability Waiver for Dead Tank Circuit Breakers - Fort Pierce Utilities Authority (FPUA)",
-      "agency": "Department of Energy",
-      "buyer": "FORT PIERCE UTILITIES AUTHORITY",
-      "items": [
-        {
-          "product": "Dead Tank Circuit Breakers",
-          "naics": "335311"
-        }
-      ],
-      "amount_usd": 8791660.0,
-      "comment_deadline": "2026-08-28",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-29",
-      "class": "Electrical gear",
-      "location": "This infrastructure project involves a series of upgrades and enhancements to existing electric substations and distribution system in Fort Pierce, Florida, a coastal and disadvantaged city on the east coast of Florida. The proposed project location is Fort Pierce, Florida."
-    },
-    {
-      "id": "6a5b9689edff1034f004b4c0",
-      "title": "Project-Specific Non-availability Waiver for Transformer Components - Fort Pierce Utilities Authority (FPUA)",
-      "agency": "Department of Energy",
-      "buyer": "FORT PIERCE UTILITIES AUTHORITY",
-      "items": [
-        {
-          "product": "Transformer Oil, Radiators, Nameplates, and Control Cabinet - MCB, Magnet, and Wiring",
-          "naics": "335311"
-        }
-      ],
-      "amount_usd": 8791660.0,
-      "comment_deadline": "2026-08-28",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-26",
-      "class": "Electrical gear",
-      "location": "This infrastructure project involves a series of upgrades and enhancements to existing electric substations and distribution system in Fort Pierce, Florida, a coastal and disadvantaged city on the east coast of Florida. The proposed project location is Fort Pierce, Florida."
-    },
-    {
-      "id": "6a5fa1d599014ba48b176b92",
-      "title": "Proposed Project-Specific Non-availability Waiver for Advance Metering Infrastructure (AMI) Technologies - Illinois Finance Authority",
-      "agency": "Department of Energy",
-      "buyer": "ILLINOIS FINANCE AUTHORITY",
-      "items": [
-        {
-          "product": "Landis + Gyr AMI 2.0 Revelo Electric Meters",
-          "naics": "221122"
-        },
-        {
-          "product": "Sensus Stratus IQ +Single Phase Meter with FlexNet Communications Board",
-          "naics": "334515"
-        },
-        {
-          "product": "Sensus Status IQ Electric Meters",
-          "naics": "334515"
-        },
-        {
-          "product": "Aclara KV2C Meter w/ Radio Switches",
-          "naics": "334515"
-        },
-        {
-          "product": "Sensus Aclara kV2c Three-phase meter with FlexNet communications",
-          "naics": "334515"
-        },
-        {
-          "product": "Landis+Gyr Network Gateway",
-          "naics": "221122"
-        },
-        {
-          "product": "Landis + Gyr RF Router and Kit with 20-Foot Cable",
-          "naics": "221122"
-        },
-        {
-          "product": "Landis+Gyr Gridstream Mobile Radio (GMR)",
-          "naics": "221122"
-        }
-      ],
-      "amount_usd": 11714510.0,
-      "comment_deadline": "2026-08-28",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-27",
-      "class": "Meters & instruments",
-      "location": "The main goal across these projects is to install AMI equipment at Illinois cooperative and municipal electric utilities that will significantly enhance grid resilience and situational awareness of disruptive events (especially extreme cold and storms), with additional outcomes of reducing outage frequency and duration, supporting grid visibility, enabling grid modernization, and creating operational efficiencies and cost savings. The upgrade will help reduce outages due to faster and more accurate issue identification and crew response time. Specifically, this will lead to a reduction in SAIDI, CAIDI, and SAIFI metrics. AMI will also enable real-time monitoring of member services at the Illinois electric coop and municipal utilities, expand their remote disconnect capabilities, data analytics, demand response, and personal energy management. This technology will enable the identification of temporary disruptions of power, thereby strengthening the distribution system and improving resiliency to widespread outages, such as those caused by extreme cold and severe storms. The proposed project location is Adams, Alexander, Brown, Fulton, Hancock, Jackson, Jefferson, Johnson, Marion, Massac, McDonough, Pike, Pope, Pulaski, Schuyler, Union, Washington, and Williamson Counties in Illinois."
-    },
-    {
-      "id": "6a5fc527f789d23b7d51b25c",
-      "title": "Project-Specific Non-availability Waiver for Multiple Electrical Products- Kansas Corporation Commission",
-      "agency": "Department of Energy",
-      "buyer": "KANSAS CORP COMMISSION",
-      "items": [
-        {
-          "product": "Clamp DE Pistol Grip #2,1/0 (6-3/0 ACSR)",
-          "naics": "332999"
-        },
-        {
-          "product": "Crossarm 8' DE Manufactured",
-          "naics": "321999"
-        },
-        {
-          "product": "Extension Link 3' Insulated",
-          "naics": "326199"
-        },
-        {
-          "product": "Foam Back-Fill (Large) 6.5 Cu Ft",
-          "naics": "326150"
-        },
-        {
-          "product": "Insulator (Epoxilator) 25 kV",
-          "naics": "335999"
-        },
-        {
-          "product": "Insulator 14.4 kV Post Type C neck",
-          "naics": "332999"
-        },
-        {
-          "product": "Linepost Poletop Brkt Stud",
-          "naics": "332722"
-        },
-        {
-          "product": "Linepost xarm Stud 5/8 \"",
-          "naics": "332722"
-        },
-        {
-          "product": "Poletop Bracket 25 kV",
-          "naics": "331318"
-        },
-        {
-          "product": "Switch Recl/Regul Byp 25 kV Pole Mount",
-          "naics": "335314"
-        }
-      ],
-      "amount_usd": 722500.0,
-      "comment_deadline": "2026-08-28",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-30",
-      "class": "Steel & metal",
-      "location": "Kansas Corporation Commission's sub-recipient, Ark Valley Electric Corporation, is proposing to procure multiple non-domestic, miscellaneous electrical components for their approved project. The AVEC System Resiliency Project seeks to address vulnerabilities in its distribution system through a series of projects including (1) replacing old conductors, (2) new monitoring and control technologies, and (3) relocation of power lines out of a hard to access private ROW. The proposed project location is: Reno County, KS and Kingman County, KS."
-    },
-    {
-      "id": "6a6a0240fc2daa7da2393004",
-      "title": "Proposed Project-Specific Non-availability Waiver for Advance Metering Infrastructure (AMI) Technologies - Georgia Environmental Finance Authority",
-      "agency": "Department of Energy",
-      "buyer": "GEORGIA ENVIRONMENTAL FINANCE AUTHORITY",
-      "items": [
-        {
-          "product": "Vision Residential Electric Meters with Disconnect Switches",
-          "naics": "334515"
-        },
-        {
-          "product": "Vision Commercial Electric Meter Family",
-          "naics": "334515"
-        },
-        {
-          "product": "RF Data Collector Units (DCUs) with Fiber/Cellular Backhaul",
-          "naics": "334220"
-        }
-      ],
-      "amount_usd": 778706.0,
-      "comment_deadline": "2026-08-28",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-25",
-      "class": "Meters & instruments",
-      "location": "The proposed infrastructure project represents a comprehensive effort to strengthen the reliability, safety, and resilience of the electric grid serving the City of Lafayette and its residents. Implementing Advanced Metering Infrastructure (AMI) and smart meters will provide the city with integrated GPS mapping and alert capabilities, enabling faster outage response, improved communication, and enhanced customer service. The system\u2019s real-time data will also support energy efficiency and conservation efforts, contributing to a more sustainable and resilient power grid for the city. The proposed project location is the City of Lafayette, Georgia"
-    },
-    {
-      "id": "6a6286c3edfd47be9ea76e09",
-      "title": "Project-Specific Nonavailability Waiver of Build America, Buy America (BABA) Requirements for City of Sauk Rapids, Minnesota, for Filter Media for the Water Treatment Plant Capacity Upgrade Project",
-      "agency": "Environmental Protection Agency",
-      "buyer": "",
-      "items": [
-        {
-          "product": "Filter media",
-          "naics": "221310"
-        }
-      ],
-      "amount_usd": 6182000.0,
-      "comment_deadline": "2026-08-20",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.epa.gov/system/files/documents/2026-08/sauk-rapids-mn-filter-media-waiver-request.pdf",
-      "class": "Plumbing & water",
-      "location": "They City of Sauk Rapids, Minnesota, Water Treatment Plant (WTP) Capacity Upgrade Project consists of several improvements at the WTP to support the increased capacity of water, primarily consisting of new filter media, flowmeters, chemical feed equipment, valves, and actuators. Given that all raw water supplies will now be routed to the single WTP, this additional raw water results in increased capacity greater than the original design. The increase in filtration flow is anticipated to result in increased backwash frequency, and potentially rapid decline in performance of the media given its age. As such, new filtration media is needed to handle the increased flow conditions."
-    },
-    {
       "id": "6a68f619d1446bc84c7cf3da",
       "title": "Made in America Law Waiver \u2013 GC Asset Holdings LLC Shipyard",
       "agency": "Department of Transportation",
-      "buyer": "GIRL SCOUTS OF THE UNITED STATES OF AMERICA",
+      "buyer": "",
       "items": [
         {
           "product": "Panel Line",
           "naics": "336611"
         }
       ],
-      "amount_usd": 1.0,
+      "amount_usd": null,
       "comment_deadline": "2026-08-20",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://www.maritime.dot.gov/sites/marad.dot.gov/files/2026-08/Final%20GCH%20Waiver%20Request%20for%20Comments%20-%205%20August%202026.pdf",
       "class": "Vehicles & machinery",
       "location": "Equipment upgrades to shipyards in Galveston and Port Arthur, TX. The equipment upgrades will provide cost-effective solutions to modernize, meet current industry standards and increase efficiencies at the yards."
-    },
-    {
-      "id": "6a59352b6d515c3f5a4ca601",
-      "title": "Proposed Project-Specific Non-availability Waiver for Conductors and Miscellaneous Line Components - Indiana Office of Energy Development",
-      "agency": "Department of Energy",
-      "buyer": "",
-      "items": [
-        {
-          "product": "ASO-398-1-N - Deadend Clamp",
-          "naics": "221122"
-        },
-        {
-          "product": "SC15HG110-CD - 100A Cutout",
-          "naics": "221122"
-        },
-        {
-          "product": "10ft-Crossarm REA Type 05FS - 10ft Crossarm",
-          "naics": "221122"
-        },
-        {
-          "product": "HPI-55-3 - Pin Insulator",
-          "naics": "221122"
-        },
-        {
-          "product": "J203Z - Crossarm Pin",
-          "naics": "221122"
-        },
-        {
-          "product": "TAPL-100-10-12 - Anchor Screw",
-          "naics": "221122"
-        },
-        {
-          "product": "M3D66B - Disconnect Switch",
-          "naics": "221122"
-        },
-        {
-          "product": "FGS21-54CR - Guy Strain Insulator",
-          "naics": "221122"
-        },
-        {
-          "product": "76444 - 12\" Machine Bolt",
-          "naics": "221122"
-        },
-        {
-          "product": "76442 - 10\" Machine Bolt",
-          "naics": "221122"
-        }
-      ],
-      "amount_usd": 275753.39,
-      "comment_deadline": "2026-08-12",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-24",
-      "class": "Electrical gear",
-      "location": "This project involves upgrading 1.93 miles of copper single-phase lines to aluminum three-phase lines to better serve the members on this circuit. Upgrading the lines to three-phase will allow for more even loading across all three phases and improve voltage drop on the lines. The project location is West of Monon, IN on County Rd N 200 W and north of State Road 16."
-    },
-    {
-      "id": "6a59845ccd12c2ce50360284",
-      "title": "Proposed Project-Specific Non-availability Waiver for Advance Metering Infrastructure (AMI) Technologies - Montana Department of Environmental Quality",
-      "agency": "Department of Energy",
-      "buyer": "MONTANA DEPARTMENT OF ENVIRONMENTAL QUALITY",
-      "items": [
-        {
-          "product": "VC-934 Collector",
-          "naics": "334220"
-        },
-        {
-          "product": "VC-932 Collector",
-          "naics": "334220"
-        },
-        {
-          "product": "VC-820 Cell modem for each Collector",
-          "naics": "334220"
-        },
-        {
-          "product": "TR-1901 Relay",
-          "naics": "334220"
-        },
-        {
-          "product": "TC-1220RD 1ph Meter Module",
-          "naics": "334220"
-        },
-        {
-          "product": "PP-1320 Centron Poly Meter Module",
-          "naics": "334220"
-        },
-        {
-          "product": "DT-116 Centron Reset Key",
-          "naics": "334290"
-        },
-        {
-          "product": "DT-410-BUN Programming Kit",
-          "naics": "334290"
-        }
-      ],
-      "amount_usd": 141788.0,
-      "comment_deadline": "2026-08-12",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-23",
-      "class": "Meters & instruments",
-      "location": "The proposed project includes the upgrade of meter infrastructure and old-line equipment to new, smart equipment for better monitoring. The new system would allow the sub-recipient to view the system remotely in real time and mitigate any unforeseen issues that may happen. It would also provide data that the sub-recipient is currently lacking, such as System Average Interruption Duration Index (SAIDI), System Average Interruption Frequency Index (SAIFI), Customer Average Interruption Duration Index (CAIDI), and Customer Average Interruption Frequency Index (CAIFI). Sub-recipient will install a cellular router in a central location and repeaters in three other locations in order to mesh cover the entire service territory. This equipment will be mounted on utility poles currently in use within the system. This phase of the project is replacing 242 old electric meters with Tantalus smart meters. This system will work with the current CMRs (compact modular reclosers). These upgrades will impact all current and future customers. The proposed project location is Troy, Montana."
-    },
-    {
-      "id": "6a45ee9158430e0693f26927",
-      "title": "(Town of La Pointe) Proposed Project-Specific Nonavailability Waiver for a Solar Powered Battery Energy Storage System",
-      "agency": "Department of Energy",
-      "buyer": "PUBLIC SERVICE COMMISSION OF WISCONSIN",
-      "items": [
-        {
-          "product": "Sol-Ark L3 High-Voltage BESS. Cell type LiFePO4 Lithium Iron Phosphate (LFP)",
-          "naics": "221114"
-        },
-        {
-          "product": "Sol-Ark Hybrid Inverter: 120/208v 3 phase output with AC/DC coupling for grid-tied PV system integration",
-          "naics": "221114"
-        }
-      ],
-      "amount_usd": 142310.0,
-      "comment_deadline": "2026-07-15",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/sites/default/files/2026-06/%28EECBG%29%20La%20Pointe%20-%20Nonavailability%20Waiver%20for%20Public%20Comment%20v2%206.24.26.pdf",
-      "class": "Electrical gear",
-      "location": "Install 37.4kW of solar PV. Install 30kW/63.6kWh of battery storage with islanding capability and to limit utility demand charges. PV and battery storage will form the microgrid without backup generator assistance, however, the existing propane generator will be integrated into the microgrid to charge the battery when the state of charge is low. An inverter is required for a photovoltaic system to convert DC power to usable AC power for the facility. The Sol-Ark inverter, being a DC coupled hybrid system, is essential for resiliency after a grid outage."
     },
     {
       "id": "6a4ce8e53e6962d27897f049",
@@ -1192,32 +672,46 @@
           "naics": "336611"
         }
       ],
-      "amount_usd": 1.0,
+      "amount_usd": null,
       "comment_deadline": "2026-07-09",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://www.maritime.dot.gov/title-xi/dot-marad-title-xi-american-workboats-inc-miao-waiver-request",
       "class": "Vehicles & machinery",
       "location": "Not an infrastructure project. The waiver would allow financing to go forward for two ocean-going tugboats. The project supports New Pacific Industrial, a shipyard in Vancouver, WA."
     },
     {
-      "id": "69fbb0b28c13574abb2e8e60",
-      "title": "(City of Toledo) Proposed Project-Specific Non-availability Waiver for Air Source Heat Pumps",
-      "agency": "Department of Energy",
+      "id": "69d9b3b9d34c949406b5f18f",
+      "title": "Project-Specific Nonavailability Waiver of Build America, Buy America Act Manufactured Products Requirements to the Great Lakes Water Authority in Michigan, for Multiple Products",
+      "agency": "Environmental Protection Agency",
       "buyer": "",
       "items": [
         {
-          "product": "Air Source Heat Pump",
-          "naics": "333415"
+          "product": "Doppler Flow Meters",
+          "naics": "334513"
+        },
+        {
+          "product": "Magnetic Flow Meters",
+          "naics": "334513"
+        },
+        {
+          "product": "Vertical Side Flow Deflection Mechanical Bar Screens and Components",
+          "naics": "333310"
+        },
+        {
+          "product": "Remote I/O Cabinets and Hardware",
+          "naics": "334513"
         }
       ],
-      "amount_usd": 285750.0,
-      "comment_deadline": "2026-06-01",
+      "amount_usd": 35021840.0,
+      "comment_deadline": "2026-07-07",
       "comment_open": false,
       "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/sites/default/files/2026-05/DOE%20EECBG%20BABA%20Nonavailability%20-%20HVAC%20Equipment%20-%20City%20of%20Toledo%20-%205.13.2026.pdf",
-      "class": "Heating & cooling",
-      "location": "Replacement of a boiler heating system and window AC units with building automation controls, a heat pump, VRF heat recovery units, and a standby 60-KW generator. The proposed project location is: Toledo Fire and Rescue Station No. 21, 1474 S Detroit Avenue, Toledo, Ohio 43614."
+      "agency_checked": true,
+      "comment_link": "https://www.epa.gov/system/files/documents/2026-06/baba-spc-glwa-combined.pdf",
+      "class": "Meters & instruments",
+      "location": "The project, which is located in Detroit, Michigan, is focused on improving facility treatment reliability, flexibility, operation, maintenance, and safety features to support planned increases in demand at the Applicant\u2019s Oakwood CSO Retention Treatment Basin and Pump Station and the Leib CSO Screening and Disinfection Facility. Improvements to the facilities are planned for the chemical feed systems, flushing systems, screening systems, disinfection processes, instrumentation, controls, and electrical systems. Additional site-specific improvements will be undertaken at both facilities."
     },
     {
       "id": "69d4675a0989d23108e27cdd",
@@ -1234,28 +728,10 @@
       "comment_deadline": "2026-04-21",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.hud.gov/hud-partners/baba",
       "class": "Heating & cooling",
       "location": ""
-    },
-    {
-      "id": "69a8a7b995ce5d694f003915",
-      "title": "Battery Energy Storage System (BESS) and Associated Microgrid Components",
-      "agency": "Department of Energy",
-      "buyer": "COLORADO ENERGY OFFICE",
-      "items": [
-        {
-          "product": "Lithium-Ion BESS: Narada NESP Series LFP batteries: 538 kWh rated DC energy @ BoL; 250 kW AC rated inverter power output. Battery management system; Battery controller",
-          "naics": "335910"
-        }
-      ],
-      "amount_usd": 787650.0,
-      "comment_deadline": "2026-03-18",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-11",
-      "class": "Electrical gear",
-      "location": "The project will provide a batter energy storage system (BESS) and associated controls and electrical infrastructure to create a microgrid at City of Wesminster buildings. Two buildings are the focus of this project. One is a comunity education and engagement center that\u2019s currently in design. This building called the \u201cResource Resilience Center,\u201d aiming to be a net-zero emissions building, will serve as the nexus of energy and natural resource education, training, and practical application. The other building to receive a BESS and microgrid is the Mature Adults Center (\u2018MAC\u2019). The MAC is the City\u2019s primary emergency shelter and is stood up as a cooling and warming shelter when deemed necessary. The microgrid at these faciliteis will serve to provide power during unstable grid conditions, electrical blackouts, and to also shave peak demand to reduce electrical utility bills. For both of these buildings, the desired BESS is of 250 kW and of ~500 kWh capacity. The proposed project location is: Westminster, CO"
     },
     {
       "id": "69a636655f8fd9f5d4aec417",
@@ -1272,6 +748,7 @@
       "comment_deadline": "2026-03-17",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": true,
       "comment_link": "https://www.epa.gov/system/files/documents/2026-03/baba_spc_aldane_combined.pdf",
       "class": "Plumbing & water",
       "location": ""
@@ -1291,93 +768,10 @@
       "comment_deadline": "2026-03-16",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://www.federalregister.gov/documents/2026/02/12/2026-02825/notice-of-proposed-modification-of-the-waiver-of-buy-america-requirements-for-electric-vehicle",
       "class": "Electrical gear",
       "location": ""
-    },
-    {
-      "id": "699e88da5fa9afc4c60793fb",
-      "title": "Battery Energy Storage System (BESS) and Associated Microgrid Components",
-      "agency": "Department of Energy",
-      "buyer": "STATE OF INDIANA",
-      "items": [
-        {
-          "product": "UL9540A certified Battery Energy Storage System (BESS)",
-          "naics": "335910"
-        }
-      ],
-      "amount_usd": 7574633.0,
-      "comment_deadline": "2026-03-11",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-07",
-      "class": "Electrical gear",
-      "location": "JCREMC is seeking to expand its existing feeder automation pilot project from primary feeders to mid-stream devices and install a 3MW/12MWH battery energy storage system (BESS) in a rural area. Together these initiatives significantly increase reliability and create resiliency against rolling blackouts, and transmission and distribution outages. The project will become part of our overall intelligent distribution grid plans that improve reliability to all 28,839 JCREMC customers and create micro grid solutions across our system. The project is necessary in demonstrating to all distribution providers in the State of Indiana how localized distribution automation and BESS technology can be implemented to benefit not only the local distribution provider but also contribute to stability of the wholesale grid during critical supply shortage periods."
-    },
-    {
-      "id": "6997940cc94d6afa0e6fad22",
-      "title": "Battery Energy Storage System (BESS) and Associated Microgrid Components",
-      "agency": "Department of Energy",
-      "buyer": "COLORADO ENERGY OFFICE",
-      "items": [
-        {
-          "product": "There are 5 batteries included in this waiver. Battery (x5) Country of Origin: Components will be sourced from several countries and assembled in the United States.",
-          "naics": "335910"
-        }
-      ],
-      "amount_usd": 905450.0,
-      "comment_deadline": "2026-02-26",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-05",
-      "class": "Electrical gear",
-      "location": "Multiple health facilities in Pueblo, CO"
-    },
-    {
-      "id": "699893b086852b05dac39864",
-      "title": "Single-phase Reclosers and Recloser Control Unit",
-      "agency": "Department of Energy",
-      "buyer": "PUBLIC UTILITY DISTRICT NO 1 OF SNOHOMISH COUNTY",
-      "items": [
-        {
-          "product": "Siemens CMR Single-phase Recloser",
-          "naics": "335313"
-        },
-        {
-          "product": "Siemens FuseSaver Single-phase Recloser",
-          "naics": "335313"
-        },
-        {
-          "product": "Siemens RCU \u2013 Singe-phase Recloser Remote Control Unit",
-          "naics": "335314"
-        }
-      ],
-      "amount_usd": 30000000.0,
-      "comment_deadline": "2026-02-26",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-06",
-      "class": "Electrical gear",
-      "location": "Snohomish County, Washington"
-    },
-    {
-      "id": "6986aed6178f509ec692b47f",
-      "title": "Proposed Waiver Cellular Meters and Routers",
-      "agency": "Department of Energy",
-      "buyer": "STATE OF INDIANA",
-      "items": [
-        {
-          "product": "AMI Meters Itron and Tantalus",
-          "naics": "334290"
-        }
-      ],
-      "amount_usd": 317900.0,
-      "comment_deadline": "2026-02-20",
-      "comment_open": false,
-      "status": "Under Consideration",
-      "comment_link": "https://www.energy.gov/management/baba-waiver-request-2026-02",
-      "class": "Meters & instruments",
-      "location": "The community of the Town of Middletown (Middletown), in Indiana's Henry County, will be joining IMPA Service Corps. (ISC) Advance Metering Infrastructure (AMI) program. The program allows IMPA members to benefit from the economies of scale as the cost of the software and analytics is spread across multiple communities (thus multiple meters). The metering technology ISC uses is called Tantalus, any of IMPA's 61 member communities who choose to participate in the program must use Tantalus compatible meters and specific Tantalus communication components."
     },
     {
       "id": "6785279204925a7298102877",
@@ -1394,6 +788,7 @@
       "comment_deadline": "2025-01-28",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://www.federalregister.gov/documents/2025/01/13/2025-00443/notice-of-proposed-waiver-of-buy-america-requirements-for-tier-0-tier-1-and-non-tiered-locomotives",
       "class": "Vehicles & machinery",
       "location": ""
@@ -1413,6 +808,7 @@
       "comment_deadline": "2025-01-04",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://www.fhwa.dot.gov/construction/contracts/waivers.cfm?id=180",
       "class": "Plumbing & water",
       "location": ""
@@ -1432,6 +828,7 @@
       "comment_deadline": "2025-01-02",
       "comment_open": false,
       "status": "Under Consideration",
+      "agency_checked": false,
       "comment_link": "https://www.fhwa.dot.gov/construction/contracts/waivers.cfm?id=178",
       "class": "Vehicles & machinery",
       "location": ""

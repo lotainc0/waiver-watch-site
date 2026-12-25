@@ -112,7 +112,7 @@
       deadlineText = left === 0 ? "Last day to comment" : left + (left === 1 ? " day left" : " days left") + " to comment";
       urgent = left <= 5;
     } else {
-      deadlineText = "Comments closed. No final decision in the federal file";
+      deadlineText = w.agency_checked ? "Comments closed. Not final on the agency's list" : "Comments closed. No final decision in the federal file";
     }
     var t = parseDay(w.comment_deadline);
 
@@ -130,7 +130,7 @@
       return el("div", wide ? { className: "wide" } : null, [el("dt", { text: label }), el("dd", { text: value, className: cls || "" })]);
     }
     var facts = el("dl", { className: "facts" }, [
-      fact("Buyer", soften(w.buyer) || "Not listed", "", true),
+      fact("Buyer", soften(w.buyer) || "See the notice", "", true),
       fact("Federal agency", w.agency || "Not listed"),
       fact("Project's federal funding", dollars || "Not listed", dollars ? "money" : "")
     ]);
@@ -186,7 +186,7 @@
       var draw = function () {
         pList.textContent = "";
         (shown ? pending : pending.slice(0, PENDING_PREVIEW)).forEach(function (w) { pList.appendChild(card(w, false)); });
-        toggle.textContent = shown ? "Show fewer" : "Show all " + pending.length + " pending";
+        toggle.textContent = shown ? "Show fewer" : "Show all " + pending.length + " requests";
         toggle.setAttribute("aria-expanded", String(shown));
       };
       toggle.hidden = pending.length <= PENDING_PREVIEW;
