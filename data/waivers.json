@@ -2,8 +2,8 @@
   "generated": "2026-12-24",
   "source": "https://www.madeinamerica.gov/media/waivers/ffa-waivers.csv",
   "counts": {
-    "under_consideration": 32,
-    "agency_checked": 19,
+    "under_consideration": 33,
+    "agency_checked": 18,
     "comment_open": 4,
     "open_in_scope": 2
   },
@@ -748,7 +748,7 @@
       "comment_deadline": "2026-03-17",
       "comment_open": false,
       "status": "Under Consideration",
-      "agency_checked": true,
+      "agency_checked": false,
       "comment_link": "https://www.epa.gov/system/files/documents/2026-03/baba_spc_aldane_combined.pdf",
       "class": "Plumbing & water",
       "location": ""
@@ -771,6 +771,26 @@
       "agency_checked": false,
       "comment_link": "https://www.federalregister.gov/documents/2026/02/12/2026-02825/notice-of-proposed-modification-of-the-waiver-of-buy-america-requirements-for-electric-vehicle",
       "class": "Electrical gear",
+      "location": ""
+    },
+    {
+      "id": "69848c138d8c183e2fb015f4",
+      "title": "Project Specific Non-Availability Waiver Build America Buy America Product Waiver: HVAC System",
+      "agency": "Northern Border Regional Commission",
+      "buyer": "",
+      "items": [
+        {
+          "product": "",
+          "naics": "334290"
+        }
+      ],
+      "amount_usd": null,
+      "comment_deadline": "2026-02-18",
+      "comment_open": false,
+      "status": "Under Consideration",
+      "agency_checked": false,
+      "comment_link": "https://www.nbrc.gov/content/BABAA",
+      "class": "Telecom & IT",
       "location": ""
     },
     {
