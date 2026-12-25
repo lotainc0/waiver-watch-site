@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Waiver Watch: same-day alerts on Buy America waivers</title>
-<meta name="description" content="When a federally funded project says no US company makes a product, Waiver Watch tells US manufacturers the same day, with the buyer, the dollars and the comment deadline.">
+<meta name="description" content="When a federally funded project says it could not find a US-made product, Waiver Watch tells US manufacturers the day the request appears in the federal file, with the buyer, the dollars and the comment deadline.">
 <meta property="og:title" content="Waiver Watch">
-<meta property="og:description" content="A federal project just said no American company makes your product. We tell US manufacturers the same day.">
+<meta property="og:description" content="A federal project just said it couldn't find a US-made version of your product. We tell US manufacturers the same day.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css">
-<!-- TODO owner: confirm address. This is the ONE place the alert email is set; every button and link on the page uses it. -->
+<!-- This is the ONE place the alert email is set; every button and link on the page uses it. -->
 <script>const ALERT_EMAIL = "waiverwatch.alerts@gmail.com";</script>
 <script src="app.js" defer></script>
 </head>
@@ -22,11 +22,11 @@
 
 <main>
   <section class="hero wrap">
-    <h1>A federal project just said no American company makes your product.</h1>
-    <p class="sub">We tell US manufacturers the same day, with the buyer, the project, the dollars and the comment deadline. Free while we test it.</p>
+    <h1>A federal project just said it couldn't find a US-made version of your product.</h1>
+    <p class="sub">We tell US manufacturers the same day it appears in the federal file, with the buyer, the project, the dollars and the comment deadline. Free while we test it.</p>
     <a class="btn btn-primary" id="alerts-btn" href="#">Send me alerts</a>
     <noscript><p class="note">Email us to get alerts: waiverwatch.alerts@gmail.com</p></noscript>
-    <p class="gloss"><strong>Buy America waiver:</strong> a request to use a foreign-made product on a federally funded project because, the buyer says, no US company makes it. The public gets at least 15 days to object.</p>
+    <p class="gloss"><strong>Buy America waiver:</strong> a request to use a foreign-made product on a federally funded project. Most say no US-made product that fits the rules and the job could be found. The public gets at least 15 days to comment.</p>
   </section>
 
   <section class="list wrap" aria-labelledby="open-h">
@@ -35,7 +35,7 @@
     <div id="open-list" class="open-list"></div>
 
     <h2 id="pending-h" class="pending-h" hidden>Waiting for a decision</h2>
-    <p class="section-sub" id="pending-sub" hidden>The comment window has closed. The agency has not decided yet.</p>
+    <p class="section-sub" id="pending-sub" hidden>The comment window has closed. The federal file shows no final decision yet.</p>
     <div id="pending-list" class="pending-list"></div>
     <button type="button" class="btn btn-quiet" id="pending-toggle" hidden aria-expanded="false" aria-controls="pending-list"></button>
   </section>
@@ -43,9 +43,9 @@
   <section class="how wrap" aria-labelledby="how-h">
     <h2 id="how-h">How it works</h2>
     <ol class="steps">
-      <li><strong>A project asks to skip Buy America.</strong> It files a waiver saying no US company makes an item it needs.</li>
-      <li><strong>We email you the same day.</strong> You get the product, the buyer, the dollars and the date comments close.</li>
-      <li><strong>You tell the agency you make it.</strong> Your comment goes on the public record before the agency decides.</li>
+      <li><strong>A project asks to skip Buy America.</strong> Most say they couldn't find a US-made product that fits.</li>
+      <li><strong>We email you the day it appears in the federal file.</strong> You get the product, the buyer, the dollars and the date comments close.</li>
+      <li><strong>You tell the agency what you make.</strong> While the comment window is open, anyone can send the agency a comment.</li>
     </ol>
     <a class="btn btn-primary" id="alerts-btn-2" href="#">Send me alerts</a>
   </section>

@@ -112,7 +112,7 @@
       deadlineText = left === 0 ? "Last day to comment" : left + (left === 1 ? " day left" : " days left") + " to comment";
       urgent = left <= 5;
     } else {
-      deadlineText = "Comment window closed — decision pending";
+      deadlineText = "Comments closed. No final decision in the federal file";
     }
     var t = parseDay(w.comment_deadline);
 
@@ -147,7 +147,7 @@
     var body = "I make this product.\n\nCompany:\nWhat you make:\nYour email:\n\n---\nWaiver: " + (w.title || "") +
       "\nBuyer: " + (w.buyer || "") + "\nAgency: " + (w.agency || "") + "\nWaiver id: " + (w.id || "") + "\n";
     var mine = el("a", { className: "btn btn-line", href: "#", text: "I make this" });
-    contactButton(mine, subj, body, "We'll help you reach the buyer before the deadline. Send it to:", "Tell us you make it");
+    contactButton(mine, subj, body, open ? "Tell us before the deadline and we'll help you find the right contact. Send it to:" : "Tell us what you make. Send it to:", "Tell us you make it");
     actions.appendChild(mine);
 
     return el("article", { className: "card" }, [h, dl, facts, actions]);

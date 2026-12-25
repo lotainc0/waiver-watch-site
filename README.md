@@ -1,6 +1,6 @@
 # Waiver Watch site
 
-One public page for Waiver Watch: it tells US manufacturers when a federally funded project files a Buy America waiver saying no US company makes their product. Plain HTML, CSS and JavaScript; no build step, no packages. Works as a GitHub Pages static site.
+One public page for Waiver Watch: it tells US manufacturers when a federally funded project files a Buy America waiver saying it could not find a US-made version of their product. Plain HTML, CSS and JavaScript; no build step, no packages. Works as a GitHub Pages static site.
 
 Files:
 - `index.html` — the page. The alert email address is set once here, in `ALERT_EMAIL` (marked `TODO owner: confirm address`).
