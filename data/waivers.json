@@ -1,33 +1,13 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "source": "https://www.madeinamerica.gov/media/waivers/ffa-waivers.csv",
   "counts": {
     "under_consideration": 32,
     "agency_checked": 18,
-    "comment_open": 4,
-    "open_in_scope": 2
+    "comment_open": 3,
+    "open_in_scope": 1
   },
   "waivers": [
-    {
-      "id": "6aee6ef83322bc06298c60bc",
-      "title": "General Applicability Nonavailability Waiver of the Buy America Domestic Content Procurement Preference as Applied to Recipients of Broadband Equity, Access, and Deployment Program",
-      "agency": "Department of Commerce",
-      "buyer": "",
-      "items": [
-        {
-          "product": "Unrepeatered submarine fiber optic cable",
-          "naics": "517810"
-        }
-      ],
-      "amount_usd": null,
-      "comment_deadline": "2026-12-27",
-      "comment_open": true,
-      "status": "Under Consideration",
-      "agency_checked": false,
-      "comment_link": "https://www.commerce.gov/oam/build-america-buy-america",
-      "class": "Telecom & IT",
-      "location": ""
-    },
     {
       "id": "6b057cadfb3728570a674866",
       "title": "Project-Specific Nonavailability Waiver of Build America, Buy America Act (BABA) Requirements to the Colorado Energy Office for Building Automation Systems and Associated Control Products",
@@ -93,6 +73,26 @@
       "agency_checked": false,
       "comment_link": "https://public-inspection.federalregister.gov/2026-24793.pdf",
       "class": "unclassified",
+      "location": ""
+    },
+    {
+      "id": "6aee6ef83322bc06298c60bc",
+      "title": "General Applicability Nonavailability Waiver of the Buy America Domestic Content Procurement Preference as Applied to Recipients of Broadband Equity, Access, and Deployment Program",
+      "agency": "Department of Commerce",
+      "buyer": "",
+      "items": [
+        {
+          "product": "Unrepeatered submarine fiber optic cable",
+          "naics": "517810"
+        }
+      ],
+      "amount_usd": null,
+      "comment_deadline": "2026-12-27",
+      "comment_open": false,
+      "status": "Under Consideration",
+      "agency_checked": false,
+      "comment_link": "https://www.commerce.gov/oam/build-america-buy-america",
+      "class": "Telecom & IT",
       "location": ""
     },
     {
